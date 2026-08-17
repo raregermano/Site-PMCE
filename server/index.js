@@ -62,29 +62,37 @@ app.use(
   )
 )
 
+app.set(
+  "trust proxy",
+  1
+)
+
 app.use(
   session({
     secret:
-      process.env
-        .SESSION_SECRET ||
-      "troque-essa-chave-depois",
+      process.env.SESSION_SECRET,
 
-    resave: false,
+    resave:
+      false,
 
-    saveUninitialized: false,
+    saveUninitialized:
+      false,
 
     cookie: {
-      httpOnly: true,
+      httpOnly:
+        true,
 
-      secure: false,
+      secure:
+        true,
 
-      sameSite: "lax",
+      sameSite:
+        "none",
 
       maxAge:
-        1000 *
+        24 *
         60 *
         60 *
-        24,
+        1000,
     },
   })
 )
