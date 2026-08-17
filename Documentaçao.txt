@@ -1,0 +1,1662 @@
+# Documentação Geral — Sistema Corporativo PMCE MTA
+
+**Projeto:** Sistema Corporativo PMCE MTA
+**Desenvolvimento:** LowgerZ Systems
+**Tipo:** Plataforma Web para MTA / Roleplay
+**Status:** Planejamento / Início do desenvolvimento
+**Versão:** 1.1
+
+> **AVISO IMPORTANTE**
+>
+> Este projeto é totalmente fictício e destinado exclusivamente ao uso em servidores de MTA e ambientes de roleplay.
+>
+> Não possui qualquer vínculo com a Polícia Militar do Ceará, Governo do Estado do Ceará, órgãos públicos, sistemas policiais ou bancos de dados reais.
+
+---
+
+# 1. Visão Geral
+
+O projeto consiste no desenvolvimento de uma plataforma web completa para gerenciamento de uma corporação fictícia inspirada na PMCE dentro de um servidor de MTA.
+
+O sistema será desenvolvido utilizando a identidade da **LowgerZ Systems** e deverá centralizar:
+
+* Portal público
+* Recrutamento
+* Editais
+* Gestão do efetivo
+* Administração da corporação
+* Registros operacionais
+* Notificações
+* Integração com Discord
+
+A plataforma será dividida principalmente em:
+
+1. Área Pública
+2. Área do Candidato
+3. Painel Interno
+4. Área Administrativa
+5. Área Operacional
+
+---
+
+# 2. Objetivos
+
+O sistema deverá permitir:
+
+* Apresentação pública da corporação
+* Publicação de notícias e comunicados
+* Publicação de editais
+* Inscrição de candidatos
+* Aplicação de provas
+* Avaliação de candidatos
+* Publicação de resultados
+* Notificações de aprovação/reprovação
+* Gerenciamento do efetivo
+* Controle de patentes
+* Controle de unidades
+* Promoções
+* Exonerações
+* Advertências e punições
+* Cursos e qualificações
+* Solicitações de ausência
+* Sistema de pontuação
+* Registro de apreensões
+* Cadastro de procurados fictícios
+* Central de consulta
+* Histórico de registros
+* Relatórios
+* Logs administrativos
+* Controle de permissões
+* Integração com Discord
+* Integração com bot
+
+---
+
+# 3. Identidade Visual
+
+O sistema seguirá o conceito visual já definido para o projeto.
+
+## Estilo
+
+* Claro
+* Moderno
+* Institucional
+* Minimalista
+* Organizado
+* Responsivo
+
+## Cores principais
+
+* Branco
+* Cinza claro
+* Azul
+* Azul escuro
+
+## Cores de status
+
+**Verde:** aprovado / concluído
+
+**Amarelo:** aguardando / em análise
+
+**Vermelho:** recusado / punição / crítico
+
+**Azul:** informações / ações
+
+## Componentes
+
+O design utilizará:
+
+* Cards
+* Ícones
+* Bordas suaves
+* Cantos arredondados
+* Sombras discretas
+* Tabelas modernas
+* Badges de status
+* Sidebar
+* Modais
+* Formulários
+
+---
+
+# 4. Identificação de Projeto Fictício
+
+O sistema deverá deixar claro que não representa um sistema governamental real.
+
+Deverá existir indicação como:
+
+**SITE FICTÍCIO PARA MTA**
+
+ou:
+
+**SISTEMA FICTÍCIO PARA JOGOS**
+
+No rodapé:
+
+**SITE FICTÍCIO PARA MTA E ROLEPLAY — SEM VÍNCULO COM ÓRGÃOS PÚBLICOS REAIS**
+
+Também poderá ser exibido:
+
+**Powered by LowgerZ Systems**
+
+---
+
+# 5. Landing Page
+
+Rota:
+
+`/`
+
+A landing page será a entrada pública do sistema.
+
+## Header
+
+Deverá possuir:
+
+* Identidade da corporação
+* Início
+* Corporação
+* Editais
+* Notícias
+* Contato
+* Painel
+* Entrar com Discord
+
+---
+
+# 6. Hero
+
+A principal seção da página deverá apresentar a corporação.
+
+Título:
+
+**POLÍCIA MILITAR DO CEARÁ**
+
+A página deverá deixar claro que se trata de uma representação fictícia utilizada no MTA.
+
+Descrição sugerida:
+
+**Sistema da corporação para gestão interna, editais e comunicação com o efetivo dentro do MTA. Organização, disciplina e controle em um só lugar.**
+
+Botões:
+
+**Acessar Painel**
+
+**Ver Editais Abertos**
+
+A composição visual poderá utilizar uma viatura preta e branca baseada na utilizada pela corporação dentro do servidor.
+
+---
+
+# 7. Recursos da Landing Page
+
+A página inicial poderá apresentar quatro recursos principais.
+
+## Gestão Completa
+
+Controle de efetivo, patentes, promoções e outros registros.
+
+## Editais Online
+
+Inscrições, provas e resultados realizados diretamente pela plataforma.
+
+## Seguro e Confiável
+
+Registro das ações administrativas e histórico do sistema.
+
+## Integração Discord
+
+Login e notificações integrados ao Discord.
+
+---
+
+# 8. Editais em Destaque
+
+A landing page deverá mostrar alguns editais atualmente disponíveis.
+
+Cada card poderá apresentar:
+
+* Número do edital
+* Unidade
+* Status
+* Quantidade de vagas
+* Data limite
+* Botão para visualizar
+
+Exemplo:
+
+**Edital Nº 05/2026 — BPRAIO**
+
+**INSCRIÇÕES ABERTAS**
+
+Vagas: 30
+
+Botão:
+
+**Ver Edital**
+
+---
+
+# 9. Notícias
+
+A landing page poderá possuir uma seção de notícias e comunicados.
+
+Exemplos:
+
+* Treinamentos
+* Mudanças internas
+* Novos sistemas
+* Resultados
+* Eventos
+* Comunicados administrativos
+
+---
+
+# 10. Login
+
+A autenticação principal será realizada através do Discord.
+
+Botão:
+
+**Entrar com Discord**
+
+O sistema poderá identificar:
+
+* Discord ID
+* Nome
+* Avatar
+* Conta vinculada
+* Tipo de usuário
+* Permissões
+
+---
+
+# 11. Tipos de Usuários
+
+## Visitante
+
+Acesso a:
+
+* Landing page
+* Corporação
+* Notícias
+* Editais
+
+## Candidato
+
+Acesso a:
+
+* Editais
+* Inscrições
+* Provas
+* Resultados
+* Notificações
+* Perfil
+
+## Membro
+
+Acesso ao painel interno de acordo com suas permissões.
+
+## Administração
+
+Acesso a funções administrativas autorizadas.
+
+## Alto Comando
+
+Acesso administrativo superior.
+
+## Administrador
+
+Controle geral da plataforma.
+
+---
+
+# 12. Área do Candidato
+
+Rota:
+
+`/candidato`
+
+Menu previsto:
+
+* Início
+* Meus Editais
+* Minhas Inscrições
+* Provas
+* Resultados
+* Notificações
+* Meu Perfil
+
+---
+
+# 13. Inscrição em Editais
+
+O candidato poderá realizar inscrições diretamente pelo site.
+
+Informações possíveis:
+
+* Nome do personagem
+* RG / ID
+* Discord
+* Informações solicitadas pelo edital
+* Perguntas personalizadas
+
+Cada edital poderá possuir seu próprio formulário.
+
+---
+
+# 14. Status das Inscrições
+
+Uma inscrição poderá possuir:
+
+* Inscrição realizada
+* Em análise
+* Inscrição aceita
+* Inscrição recusada
+* Prova pendente
+* Prova realizada
+* Entrevista
+* Avaliação
+* Aguardando resultado
+* Aprovado
+* Reprovado
+* Ausente
+* Desclassificado
+
+---
+
+# 15. Etapas dos Editais
+
+Cada edital poderá possuir etapas configuráveis.
+
+Exemplo:
+
+**Inscrição → Prova Teórica → Entrevista → Avaliação → Resultado**
+
+Outro edital poderá utilizar:
+
+**Inscrição → Entrevista → Resultado**
+
+---
+
+# 16. Sistema de Provas
+
+As provas poderão ser realizadas pelo site.
+
+Configurações:
+
+* Título
+* Instruções
+* Tempo limite
+* Número de questões
+* Nota mínima
+* Tentativas permitidas
+
+---
+
+# 17. Questões
+
+## Objetivas
+
+* Pergunta
+* Alternativas
+* Resposta correta
+* Pontuação
+
+## Discursivas
+
+* Pergunta
+* Resposta
+* Nota manual
+* Observação do avaliador
+
+Questões objetivas poderão possuir correção automática.
+
+---
+
+# 18. Resultados
+
+Após a conclusão do processo, o resultado será disponibilizado no painel.
+
+Exemplo:
+
+**PARABÉNS!**
+
+**VOCÊ FOI APROVADO**
+
+**Edital Nº 05/2026 — BPRAIO**
+
+O candidato poderá receber instruções sobre a próxima etapa.
+
+---
+
+# 19. Notificação de Resultado
+
+O sistema poderá enviar:
+
+* Notificação no painel
+* Notificação pelo Discord
+* DM pelo bot
+* Aviso em canal configurado
+
+---
+
+# 20. Gerenciamento de Editais
+
+Rota:
+
+`/painel/editais`
+
+Administradores autorizados poderão:
+
+* Criar edital
+* Editar edital
+* Publicar edital
+* Encerrar edital
+* Criar etapas
+* Criar perguntas
+* Criar provas
+* Visualizar inscritos
+* Avaliar candidatos
+* Publicar resultados
+* Enviar notificações
+
+---
+
+# 21. Painel Interno
+
+Rota:
+
+`/painel`
+
+O painel utilizará sidebar lateral.
+
+## Painel Principal
+
+* Dashboard
+* Meu Perfil
+* Notificações
+
+## Meu Serviço
+
+* Ausências
+* Pontuação
+
+## Corporação
+
+* Efetivo
+* Unidades
+* Promoções
+* Punições
+* Cursos
+
+## Operacional
+
+* Apreensões
+* Procurados
+* Central de Consulta
+
+---
+
+# 22. Dashboard
+
+O Dashboard deverá apresentar um resumo das principais informações.
+
+## Corporação
+
+* Membros ativos
+* Promoções recentes
+* Punições ativas
+* Distribuição por patente
+
+## Recrutamento
+
+* Editais abertos
+* Inscritos
+* Em avaliação
+* Aprovados
+
+## Operacional
+
+* Apreensões recentes
+* Procurados ativos
+* Registros recentes
+
+## Atividades
+
+* Promoções
+* Punições
+* Novos membros
+* Editais
+* Registros administrativos
+
+---
+
+# 23. Meu Perfil
+
+Cada membro poderá visualizar seu próprio perfil.
+
+Informações:
+
+* Avatar
+* Nome
+* QRA
+* RG / ID
+* Discord
+* Patente
+* Unidade
+* Data de entrada
+* Situação
+* Pontuação
+* Cursos
+* Histórico
+
+---
+
+# 24. Ausências
+
+Rota:
+
+`/painel/ausencias`
+
+O sistema permitirá que um membro solicite afastamento temporário das atividades da corporação.
+
+## Nova Solicitação
+
+Campos:
+
+* Data de início
+* Data de fim
+* Motivo
+* Detalhes adicionais
+
+Botão:
+
+**Enviar Solicitação**
+
+A solicitação será encaminhada para análise da cadeia de comando.
+
+---
+
+# 25. Status das Ausências
+
+Uma solicitação poderá possuir:
+
+### Aguardando
+
+Ainda não analisada.
+
+### Aprovada
+
+Ausência autorizada.
+
+### Recusada
+
+Solicitação não autorizada.
+
+### Cancelada
+
+Cancelada pelo próprio usuário ou administração.
+
+---
+
+# 26. Histórico de Ausências
+
+A tela deverá apresentar:
+
+* Protocolo
+* Período solicitado
+* Quantidade de dias
+* Motivo
+* Status
+* Data da solicitação
+* Ações
+
+Também poderá mostrar cards:
+
+* Total de solicitações
+* Aguardando análise
+* Aprovadas
+* Recusadas
+
+---
+
+# 27. Análise de Ausências
+
+Usuários autorizados poderão visualizar solicitações pendentes.
+
+Poderão:
+
+* Aprovar
+* Recusar
+* Adicionar observação
+
+A decisão deverá registrar:
+
+* Responsável
+* Data
+* Horário
+* Observação
+
+---
+
+# 28. Pontuação
+
+Rota:
+
+`/painel/pontuacao`
+
+O sistema poderá registrar a pontuação interna do membro.
+
+Poderá apresentar:
+
+* Pontuação atual
+* Pontos recebidos
+* Pontos removidos
+* Motivo
+* Responsável
+* Data
+* Histórico
+
+As regras de pontuação serão definidas posteriormente.
+
+---
+
+# 29. Efetivo
+
+Rota:
+
+`/painel/efetivo`
+
+Deverá apresentar:
+
+* Nome
+* QRA
+* RG / ID
+* Discord
+* Patente
+* Unidade
+* Data de entrada
+* Situação
+* Última promoção
+
+Filtros poderão ser adicionados por:
+
+* Nome
+* Patente
+* Unidade
+* Situação
+
+---
+
+# 30. Perfil do Militar
+
+Cada membro possuirá uma ficha administrativa.
+
+Poderá conter:
+
+* Informações do membro
+* Patente
+* Unidade
+* Promoções
+* Punições
+* Cursos
+* Pontuação
+* Ausências
+* Histórico administrativo
+
+---
+
+# 31. Patentes
+
+A hierarquia será configurável.
+
+Cada patente poderá possuir:
+
+* Nome
+* Ordem hierárquica
+* Permissões
+* Funções disponíveis
+
+---
+
+# 32. Unidades
+
+Rota:
+
+`/painel/unidades`
+
+Exemplos fictícios utilizados dentro do servidor:
+
+* BPRAIO
+* BPRE
+* BPTUR
+* Outras unidades
+
+Cada unidade poderá apresentar:
+
+* Comandante
+* Subcomandante
+* Efetivo
+* Informações
+* Estatísticas
+
+---
+
+# 33. Promoções
+
+Rota:
+
+`/painel/promocoes`
+
+Cada promoção deverá registrar:
+
+* Militar
+* Patente anterior
+* Nova patente
+* Responsável
+* Data
+* Motivo
+* Observação
+
+Todo o histórico deverá permanecer salvo.
+
+---
+
+# 34. Exonerações
+
+Embora não seja necessário aparecer como opção principal na sidebar, o sistema poderá possuir módulo administrativo de exoneração.
+
+Registro:
+
+* Militar
+* Patente
+* Unidade
+* Motivo
+* Responsável
+* Data
+* Observações
+
+O histórico não deverá ser apagado.
+
+---
+
+# 35. Punições
+
+Rota:
+
+`/painel/punicoes`
+
+Poderão existir:
+
+* Advertência
+* Suspensão
+* Rebaixamento
+* Outras punições internas do RP
+
+Cada punição poderá possuir:
+
+* Militar
+* Tipo
+* Motivo
+* Responsável
+* Data
+* Situação
+* Evidências
+* Observações
+
+---
+
+# 36. Cursos
+
+Rota:
+
+`/painel/cursos`
+
+O sistema poderá registrar cursos e qualificações.
+
+Campos:
+
+* Curso
+* Militar
+* Instrutor
+* Data
+* Resultado
+* Observação
+
+Os cursos concluídos poderão aparecer no perfil do militar.
+
+---
+
+# 37. Área Operacional
+
+A sidebar deverá possuir uma divisão visual simples denominada:
+
+**OPERACIONAL**
+
+Não deverá utilizar caixa, destaque ou borda especial.
+
+Abaixo estarão:
+
+* Apreensões
+* Procurados
+* Central de Consulta
+
+---
+
+# 38. Apreensões
+
+Rota:
+
+`/painel/apreensoes`
+
+Destinada ao registro das apreensões realizadas dentro do servidor.
+
+---
+
+# 39. Registro de Apreensão
+
+Uma apreensão poderá conter:
+
+* Número da ocorrência
+* Nome do personagem
+* RG / ID
+* Data
+* Horário
+* Local dentro do jogo
+* Unidade
+* Viatura
+* Responsável
+* Policiais envolvidos
+* Motivo
+* Descrição
+* Materiais apreendidos
+* Veículos relacionados
+* Observações
+* Evidências / prints
+
+---
+
+# 40. Materiais Apreendidos
+
+Categorias poderão incluir itens fictícios existentes no servidor:
+
+* Armas
+* Munições
+* Entorpecentes fictícios
+* Dinheiro relacionado ao RP
+* Veículos
+* Outros itens do servidor
+
+Cada item poderá possuir:
+
+* Nome
+* Categoria
+* Quantidade
+
+---
+
+# 41. Consulta de Apreensões
+
+Será possível pesquisar por:
+
+* Nome
+* RG / ID
+* Número da ocorrência
+* Policial responsável
+* Unidade
+* Data
+* Material
+
+---
+
+# 42. Procurados
+
+Rota:
+
+`/painel/procurados`
+
+A área será destinada exclusivamente a personagens procurados dentro do ambiente fictício do servidor.
+
+---
+
+# 43. Cadastro de Procurado
+
+Poderá possuir:
+
+* Nome
+* RG / ID
+* Foto
+* Apelido
+* Motivo
+* Descrição
+* Prioridade
+* Data
+* Responsável
+* Unidade
+* Última localização dentro do jogo
+* Veículo
+* Placa
+* Evidências
+* Observações
+
+---
+
+# 44. Status de Procurado
+
+* Procurado
+* Localizado
+* Detido
+* Encerrado
+* Cancelado
+
+---
+
+# 45. Prioridade
+
+### Baixa
+
+Registro comum.
+
+### Média
+
+Requer atenção.
+
+### Alta
+
+Registro prioritário dentro do RP.
+
+### Crítica
+
+Ocorrência especial dentro do servidor.
+
+---
+
+# 46. Ficha do Procurado
+
+Deverá apresentar:
+
+* Foto
+* Nome
+* RG / ID
+* Apelido
+* Status
+* Prioridade
+* Motivo
+* Data
+* Última localização
+* Veículos
+* Evidências
+* Observações
+* Responsável
+
+Também deverá existir histórico de alterações.
+
+---
+
+# 47. Encerramento de Procurado
+
+O registro poderá ser encerrado.
+
+Será solicitado:
+
+* Motivo
+* Responsável
+* Data
+* Observação
+* Evidência opcional
+
+O registro não deverá ser excluído.
+
+Será mantido no histórico.
+
+---
+
+# 48. Central de Consulta
+
+Rota:
+
+`/painel/consulta`
+
+Funcionará como uma central para localizar informações relacionadas a personagens do servidor.
+
+Pesquisa:
+
+* Nome
+* RG / ID
+
+---
+
+# 49. Ficha Central
+
+Ao pesquisar um personagem, poderão ser apresentados:
+
+## Identificação
+
+* Nome
+* RG / ID
+* Foto
+* Situação
+
+## Procurados
+
+* Status atual
+* Motivo
+* Prioridade
+* Histórico
+
+## Apreensões
+
+* Quantidade
+* Datas
+* Materiais
+* Ocorrências
+
+## Veículos
+
+* Modelo
+* Placa
+* Registros relacionados
+
+## Histórico
+
+Linha do tempo contendo registros relacionados ao personagem.
+
+---
+
+# 50. Notificações
+
+Rota:
+
+`/painel/notificacoes`
+
+Categorias:
+
+* Sistema
+* Editais
+* Resultados
+* Corporação
+* Administração
+* Ausências
+
+Cada notificação poderá possuir:
+
+* Título
+* Mensagem
+* Data
+* Status lida/não lida
+* Link relacionado
+
+---
+
+# 51. Integração Discord
+
+Recursos previstos:
+
+* Login OAuth2
+* Identificação do usuário
+* Avatar
+* Discord ID
+* Notificações
+* Resultados de editais
+* Comunicados
+* Integração com cargos
+* Integração com bot
+
+---
+
+# 52. Integração com Bot
+
+O bot poderá futuramente utilizar uma API do sistema.
+
+Exemplo de promoção:
+
+1. Promoção realizada pelo painel
+2. Banco atualizado
+3. Bot recebe a informação
+4. Cargo do Discord atualizado
+5. Embed enviado
+6. Log registrado
+
+O mesmo conceito poderá ser utilizado em outros módulos.
+
+---
+
+# 53. Sistema de Permissões
+
+O sistema deverá utilizar permissões específicas.
+
+Exemplos:
+
+`efetivo.visualizar`
+
+`efetivo.editar`
+
+`promocao.criar`
+
+`exoneracao.criar`
+
+`punicao.criar`
+
+`punicao.remover`
+
+`ausencia.solicitar`
+
+`ausencia.avaliar`
+
+`edital.criar`
+
+`edital.editar`
+
+`edital.avaliar`
+
+`edital.publicar`
+
+`apreensao.visualizar`
+
+`apreensao.criar`
+
+`apreensao.editar`
+
+`procurado.visualizar`
+
+`procurado.criar`
+
+`procurado.editar`
+
+`procurado.encerrar`
+
+`logs.visualizar`
+
+`configuracoes.editar`
+
+---
+
+# 54. Permissões por Patente
+
+As permissões poderão ser relacionadas às patentes.
+
+Um membro comum terá acesso apenas às funções necessárias.
+
+Graduações superiores poderão receber funções administrativas.
+
+Oficiais poderão possuir acesso adicional.
+
+Alto Comando terá acesso às áreas estratégicas.
+
+Administrador terá acesso geral.
+
+As regras serão definidas posteriormente.
+
+---
+
+# 55. Logs
+
+Toda ação administrativa importante deverá gerar registro.
+
+Exemplos:
+
+* Login
+* Promoção
+* Exoneração
+* Punição
+* Alteração de membro
+* Solicitação de ausência
+* Aprovação de ausência
+* Recusa de ausência
+* Edital criado
+* Edital alterado
+* Resultado publicado
+* Apreensão registrada
+* Procurado cadastrado
+* Procurado alterado
+* Procurado encerrado
+* Permissão alterada
+
+---
+
+# 56. Informações dos Logs
+
+Cada log deverá registrar:
+
+* Usuário responsável
+* Discord ID
+* Ação
+* Data
+* Horário
+* Registro afetado
+* Informação anterior
+* Nova informação
+
+---
+
+# 57. Relatórios
+
+O sistema poderá futuramente gerar relatórios sobre:
+
+* Efetivo
+* Promoções
+* Exonerações
+* Punições
+* Ausências
+* Pontuação
+* Editais
+* Aprovações
+* Apreensões
+* Procurados
+* Unidades
+* Atividade administrativa
+
+---
+
+# 58. Estrutura de Rotas
+
+## Público
+
+`/`
+
+`/corporacao`
+
+`/editais`
+
+`/editais/[id]`
+
+`/noticias`
+
+`/noticias/[id]`
+
+`/contato`
+
+`/login`
+
+## Candidato
+
+`/candidato`
+
+`/candidato/editais`
+
+`/candidato/inscricoes`
+
+`/candidato/provas`
+
+`/candidato/resultados`
+
+`/candidato/notificacoes`
+
+`/candidato/perfil`
+
+## Painel
+
+`/painel`
+
+`/painel/perfil`
+
+`/painel/notificacoes`
+
+`/painel/ausencias`
+
+`/painel/pontuacao`
+
+`/painel/efetivo`
+
+`/painel/membros/[id]`
+
+`/painel/unidades`
+
+`/painel/promocoes`
+
+`/painel/punicoes`
+
+`/painel/cursos`
+
+`/painel/editais`
+
+`/painel/apreensoes`
+
+`/painel/procurados`
+
+`/painel/consulta`
+
+`/painel/relatorios`
+
+`/painel/logs`
+
+`/painel/configuracoes`
+
+---
+
+# 59. Banco de Dados
+
+Banco previsto:
+
+**PostgreSQL**
+
+Principais estruturas:
+
+* Usuários
+* Membros
+* Patentes
+* Unidades
+* Permissões
+* Promoções
+* Exonerações
+* Punições
+* Ausências
+* Pontuação
+* Cursos
+* Editais
+* Inscrições
+* Etapas
+* Provas
+* Questões
+* Respostas
+* Resultados
+* Personagens
+* Apreensões
+* Itens apreendidos
+* Procurados
+* Veículos
+* Notícias
+* Notificações
+* Logs
+
+---
+
+# 60. Tecnologias
+
+## Front-end
+
+* React
+* TypeScript
+* Vite
+* Tailwind CSS
+
+## Back-end
+
+A tecnologia será definida durante o desenvolvimento.
+
+O backend será responsável por:
+
+* API
+* Regras de negócio
+* Autenticação
+* Permissões
+* Banco
+* Integrações
+
+## Banco de Dados
+
+* PostgreSQL
+
+## Autenticação
+
+* Discord OAuth2
+
+---
+
+# 61. Segurança
+
+O sistema deverá possuir:
+
+* Autenticação
+* Sessões seguras
+* Controle de permissões
+* Proteção das rotas
+* Validação de dados
+* Registro de ações
+* Controle de upload
+* Limitação de requisições
+* Proteção contra alterações não autorizadas
+
+Nenhuma permissão administrativa deverá depender apenas do front-end.
+
+O backend deverá validar todas as ações.
+
+---
+
+# 62. Responsividade
+
+O sistema deverá funcionar em:
+
+* Desktop
+* Notebook
+* Tablet
+* Smartphone
+
+O painel será desenvolvido principalmente pensando em desktop, mas deverá permanecer utilizável em dispositivos móveis.
+
+---
+
+# 63. Estrutura de Desenvolvimento
+
+## Fase 1 — Planejamento
+
+* Documentação
+* Identidade visual
+* Arquitetura
+* Permissões
+* Banco
+
+## Fase 2 — Front-end Base
+
+* React
+* TypeScript
+* Vite
+* Tailwind
+* Componentes
+* Navegação
+
+## Fase 3 — Landing Page
+
+* Header
+* Hero
+* Recursos
+* Editais
+* Notícias
+* CTA
+* Footer
+
+## Fase 4 — Autenticação
+
+* Discord
+* Sessões
+* Usuários
+* Controle de acesso
+
+## Fase 5 — Candidato
+
+* Editais
+* Inscrição
+* Provas
+* Resultados
+* Notificações
+
+## Fase 6 — Painel
+
+* Dashboard
+* Sidebar
+* Perfil
+* Notificações
+* Ausências
+* Pontuação
+
+## Fase 7 — Corporação
+
+* Efetivo
+* Unidades
+* Promoções
+* Punições
+* Cursos
+
+## Fase 8 — Operacional
+
+* Apreensões
+* Procurados
+* Central de Consulta
+
+## Fase 9 — Administração
+
+* Permissões
+* Logs
+* Relatórios
+* Configurações
+
+## Fase 10 — Integrações
+
+* Discord
+* Bot
+* Notificações
+
+## Fase 11 — Produção
+
+* Testes
+* Segurança
+* Responsividade
+* Hospedagem
+* Domínio
+* Backups
+
+---
+
+# 64. Estrutura LowgerZ
+
+O sistema poderá utilizar um subdomínio da LowgerZ.
+
+Exemplos:
+
+`pmce.lowgerz.com`
+
+`painel.lowgerz.com`
+
+`corp.lowgerz.com`
+
+A estrutura poderá futuramente ser adaptada para atender outras corporações de MTA através da LowgerZ.
+
+---
+
+# 65. Expansões Futuras
+
+Poderão ser adicionados:
+
+* Controle de serviço
+* Frequência
+* Metas
+* Treinamentos
+* Certificados
+* Medalhas
+* Condecorações
+* Operações
+* Estatísticas avançadas
+* Gráficos
+* API pública/privada
+* Sistema multi-corporação
+* Personalização por corporação
+* Aplicativo mobile
+
+---
+
+# 66. Princípios
+
+## Organização
+
+Centralizar informações importantes.
+
+## Segurança
+
+Controlar acesso e alterações.
+
+## Praticidade
+
+Diminuir processos manuais.
+
+## Transparência
+
+Manter histórico das ações.
+
+## Integração
+
+Conectar site, Discord e bot.
+
+## Escalabilidade
+
+Permitir novas funções futuramente.
+
+---
+
+# 67. Status Atual
+
+**Planejamento:** Em andamento
+
+**Documentação:** Versão inicial consolidada
+
+**Identidade visual:** Definida
+
+**Landing Page:** Conceito visual definido
+
+**Painel:** Conceito visual definido
+
+**Ausências:** Conceito visual definido
+
+**Desenvolvimento:** Início
+
+---
+
+# 68. Primeira Meta de Desenvolvimento
+
+A primeira versão será iniciada pela **Landing Page**.
+
+Ordem:
+
+1. Configuração do projeto
+2. Header
+3. Hero
+4. Recursos
+5. Editais
+6. Notícias
+7. CTA
+8. Footer
+9. Responsividade
+
+Após a landing page estar concluída, será iniciada a estrutura de autenticação e do painel.
+
+---
+
+# 69. Objetivo Final
+
+O projeto deverá resultar em uma plataforma completa:
+
+**Portal Público**
+
+*
+
+**Sistema de Recrutamento**
+
+*
+
+**Área do Candidato**
+
+*
+
+**Gestão da Corporação**
+
+*
+
+**Sistema Operacional**
+
+*
+
+**Discord**
+
+*
+
+**Bot**
+
+Tudo integrado dentro do ecossistema da **LowgerZ Systems**.
+
+---
+
+**PMCE Corporação — Projeto fictício para MTA / Roleplay**
+
+**Powered by LowgerZ Systems**
+
+**Sem vínculo com a Polícia Militar do Ceará, Governo do Estado do Ceará ou qualquer órgão público real.**

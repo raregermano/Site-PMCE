@@ -1,0 +1,834 @@
+/* =========================================
+   PÁGINA
+========================================= */
+
+.profile-page {
+  min-height: 100vh;
+  padding: 38px 42px 70px;
+
+  background: transparent;
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.profile-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #0866f5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.profile-back:hover {
+  opacity: 0.8;
+  transform: translateX(-2px);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.profile-container {
+  width: 100%;
+  max-width: 1450px;
+
+  margin: 38px auto 0;
+}
+
+
+/* =========================================
+   CABEÇALHO DA PÁGINA
+========================================= */
+
+.profile-page-heading {
+  margin-bottom: 28px;
+}
+
+.profile-page-heading > span {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.profile-page-heading h1 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 42px;
+  font-weight: 800;
+
+  letter-spacing: -1.5px;
+}
+
+.profile-page-heading p {
+  max-width: 680px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   CARD PRINCIPAL
+========================================= */
+
+.profile-main-card {
+  overflow: hidden;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 18px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 4px 20px rgba(16, 24, 40, 0.04);
+}
+
+
+/* =========================================
+   CAPA
+========================================= */
+
+.profile-cover {
+  height: 145px;
+
+  position: relative;
+
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(255, 255, 255, 0.15),
+      transparent 30%
+    ),
+    linear-gradient(
+      120deg,
+      #061a35 0%,
+      #073b77 45%,
+      #0866f5 100%
+    );
+}
+
+.profile-cover::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  opacity: 0.15;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.12) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.12) 1px,
+      transparent 1px
+    );
+
+  background-size: 32px 32px;
+}
+
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+.profile-main-content {
+  position: relative;
+
+  padding: 0 34px 30px;
+}
+
+
+/* =========================================
+   AVATAR
+========================================= */
+
+.profile-avatar-wrapper {
+  width: 112px;
+  height: 112px;
+
+  position: relative;
+
+  margin-top: -56px;
+
+  border: 5px solid #ffffff;
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 25px rgba(16, 24, 40, 0.13);
+}
+
+.profile-avatar {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+}
+
+.profile-avatar-fallback {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+
+  font-size: 34px;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   ÍCONE VERIFICADO
+========================================= */
+
+.profile-online {
+  width: 31px;
+  height: 31px;
+
+  position: absolute;
+
+  right: -2px;
+  bottom: 2px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+
+  background: #0866f5;
+
+  color: #ffffff;
+}
+
+
+/* =========================================
+   IDENTIDADE
+========================================= */
+
+.profile-identity {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  margin-top: 16px;
+}
+
+.profile-label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 1.2px;
+}
+
+.profile-identity h2 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 28px;
+  font-weight: 800;
+
+  letter-spacing: -0.7px;
+}
+
+.profile-identity p {
+  margin: 5px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 13px;
+}
+
+
+/* =========================================
+   SITUAÇÃO
+========================================= */
+
+.profile-situation {
+  min-width: 95px;
+  height: 36px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  padding: 0 13px;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 999px;
+
+  background: #f9fafb;
+
+  color: #667085;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.profile-situation > span {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #98a2b3;
+}
+
+.profile-situation.active {
+  border-color: #bbf7d0;
+
+  background: #f0fdf4;
+
+  color: #15803d;
+}
+
+.profile-situation.active > span {
+  background: #22c55e;
+
+  box-shadow:
+    0 0 0 3px rgba(34, 197, 94, 0.12);
+}
+
+
+/* =========================================
+   GRID PRINCIPAL
+========================================= */
+
+.profile-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.35fr)
+    minmax(360px, 0.65fr);
+
+  gap: 22px;
+
+  margin-top: 22px;
+}
+
+
+/* =========================================
+   SEÇÕES
+========================================= */
+
+.profile-section {
+  padding: 28px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 4px 18px rgba(16, 24, 40, 0.03);
+}
+
+.profile-section-header {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  padding-bottom: 22px;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.profile-section-icon {
+  width: 44px;
+  height: 44px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.profile-section-header h3 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.profile-section-header p {
+  margin: 4px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   DADOS POLICIAIS
+========================================= */
+
+.profile-info-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 14px;
+
+  margin-top: 22px;
+}
+
+.profile-info-item {
+  min-height: 92px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 18px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 12px;
+
+  background: #fafbfc;
+
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.profile-info-item:hover {
+  border-color: #cfd9e8;
+
+  background: #ffffff;
+
+  transform: translateY(-1px);
+}
+
+.profile-info-icon {
+  width: 40px;
+  height: 40px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.profile-info-item span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.profile-info-item strong {
+  display: block;
+
+  overflow-wrap: anywhere;
+
+  color: #344054;
+
+  font-size: 13px;
+  font-weight: 750;
+}
+
+
+/* =========================================
+   DISCORD
+========================================= */
+
+.profile-discord-card {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-top: 22px;
+
+  padding: 18px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 12px;
+
+  background: #fafbfc;
+}
+
+.profile-discord-card img,
+.profile-discord-avatar {
+  width: 52px;
+  height: 52px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+}
+
+.profile-discord-card img {
+  object-fit: cover;
+}
+
+.profile-discord-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.profile-discord-card strong {
+  display: block;
+
+  color: #101828;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.profile-discord-card span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   DISCORD ID
+========================================= */
+
+.profile-discord-id {
+  margin-top: 14px;
+
+  padding: 16px 18px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 11px;
+
+  background: #ffffff;
+}
+
+.profile-discord-id span {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.profile-discord-id strong {
+  display: block;
+
+  overflow-wrap: anywhere;
+
+  color: #475467;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   CONTA VINCULADA
+========================================= */
+
+.profile-linked {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 11px;
+
+  margin-top: 14px;
+
+  padding: 15px 17px;
+
+  border: 1px solid #bbf7d0;
+  border-radius: 11px;
+
+  background: #f0fdf4;
+
+  color: #15803d;
+}
+
+.profile-linked > svg {
+  flex-shrink: 0;
+
+  margin-top: 1px;
+}
+
+.profile-linked strong {
+  display: block;
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.profile-linked span {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #4d7c5a;
+
+  font-size: 10px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   AVISO ADMINISTRATIVO
+========================================= */
+
+.profile-notice {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 14px;
+
+  margin-top: 22px;
+
+  padding: 20px 22px;
+
+  border: 1px solid #dbe7fb;
+  border-radius: 14px;
+
+  background: #f4f8ff;
+}
+
+.profile-notice-icon {
+  width: 39px;
+  height: 39px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #e5efff;
+
+  color: #0866f5;
+}
+
+.profile-notice strong {
+  display: block;
+
+  color: #344054;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.profile-notice p {
+  max-width: 900px;
+
+  margin: 5px 0 0;
+
+  color: #667085;
+
+  font-size: 11px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1050px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 760px) {
+  .profile-page {
+    padding:
+      26px 20px
+      50px;
+  }
+
+  .profile-container {
+    margin-top: 28px;
+  }
+
+  .profile-page-heading h1 {
+    font-size: 34px;
+  }
+
+  .profile-cover {
+    height: 120px;
+  }
+
+  .profile-main-content {
+    padding:
+      0 22px
+      24px;
+  }
+
+  .profile-avatar-wrapper {
+    width: 96px;
+    height: 96px;
+
+    margin-top: -48px;
+  }
+
+  .profile-identity {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .profile-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-section {
+    padding: 22px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .profile-page {
+    padding:
+      22px 14px
+      40px;
+  }
+
+  .profile-page-heading h1 {
+    font-size: 30px;
+  }
+
+  .profile-main-card,
+  .profile-section {
+    border-radius: 14px;
+  }
+
+  .profile-main-content {
+    padding:
+      0 18px
+      22px;
+  }
+
+  .profile-section {
+    padding: 18px;
+  }
+
+  .profile-info-item {
+    min-height: 82px;
+
+    padding: 15px;
+  }
+
+  .profile-notice {
+    padding: 17px;
+  }
+}

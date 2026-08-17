@@ -1,0 +1,980 @@
+/* =========================================
+   PÁGINA
+========================================= */
+
+.consulta-page {
+  min-height: 100vh;
+  padding: 38px 42px 70px;
+
+  background: transparent;
+  color: #101828;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.consulta-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #0866f5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.consulta-back:hover {
+  opacity: 0.8;
+  transform: translateX(-2px);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.consulta-container {
+  width: 100%;
+  max-width: 1600px;
+
+  margin: 40px auto 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.consulta-header > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.consulta-header h1 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 44px;
+  font-weight: 800;
+
+  letter-spacing: -1.4px;
+}
+
+.consulta-header p {
+  max-width: 700px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   PAINEL DE BUSCA
+========================================= */
+
+.consulta-search-panel {
+  margin-top: 34px;
+
+  padding: 26px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  border: 1px solid #dfe5ec;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.04);
+}
+
+.consulta-search-icon {
+  width: 56px;
+  height: 56px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.consulta-search-content {
+  flex: 1;
+}
+
+.consulta-search-content > label {
+  display: block;
+
+  margin-bottom: 9px;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+
+/* =========================================
+   INPUT PRINCIPAL
+========================================= */
+
+.consulta-search-input {
+  min-height: 54px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding-left: 14px;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.consulta-search-input:focus-within {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+.consulta-search-input input {
+  flex: 1;
+
+  min-width: 0;
+  height: 52px;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.consulta-search-input input::placeholder {
+  color: #98a2b3;
+}
+
+.consulta-search-input button {
+  height: 44px;
+
+  margin-right: 5px;
+  padding: 0 20px;
+
+  border: 0;
+  border-radius: 8px;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.consulta-search-input button:hover {
+  background: #075bd8;
+}
+
+.consulta-search-input button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   ERRO
+========================================= */
+
+.consulta-error {
+  margin: 9px 0 0;
+
+  color: #b42318;
+
+  font-size: 10px;
+}
+
+
+/* =========================================
+   ESTADO INICIAL
+========================================= */
+
+.consulta-start,
+.consulta-not-found {
+  min-height: 320px;
+
+  margin-top: 24px;
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+
+  text-align: center;
+}
+
+.consulta-start > svg,
+.consulta-not-found > svg {
+  margin-bottom: 8px;
+
+  color: #0866f5;
+}
+
+.consulta-start strong,
+.consulta-not-found strong {
+  color: #344054;
+
+  font-size: 15px;
+}
+
+.consulta-start p,
+.consulta-not-found p {
+  margin: 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   RESUMO
+========================================= */
+
+.consulta-summary {
+  margin-top: 24px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 16px;
+}
+
+.consulta-summary article {
+  min-height: 132px;
+
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 7px 25px rgba(15, 23, 42, 0.035);
+}
+
+.consulta-summary article > div {
+  width: 42px;
+  height: 42px;
+
+  margin-bottom: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.consulta-summary strong {
+  color: #101828;
+
+  font-size: 27px;
+  line-height: 1;
+}
+
+.consulta-summary span {
+  margin-top: 7px;
+
+  color: #667085;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   ALERTA DE PROCURADO
+========================================= */
+
+.consulta-wanted-alert {
+  position: relative;
+
+  margin-top: 20px;
+  padding: 22px 24px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  overflow: hidden;
+
+  border: 1px solid #fecdca;
+  border-radius: 14px;
+
+  background: #fef3f2;
+}
+
+.consulta-wanted-icon {
+  width: 50px;
+  height: 50px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #fee4e2;
+
+  color: #b42318;
+}
+
+.consulta-wanted-alert > div:nth-child(2) {
+  flex: 1;
+}
+
+.consulta-wanted-alert > div:nth-child(2) > span {
+  display: block;
+
+  color: #b42318;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+.consulta-wanted-alert h2 {
+  margin: 4px 0 0;
+
+  color: #7a271a;
+
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.consulta-wanted-alert p {
+  margin: 5px 0 0;
+
+  color: #912018;
+
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.consulta-wanted-priority {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 10px;
+
+  border: 1px solid #fda29b;
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #b42318;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   SEÇÕES
+========================================= */
+
+.consulta-section {
+  margin-top: 22px;
+
+  overflow: hidden;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.035);
+}
+
+.consulta-section-header {
+  padding: 22px 24px;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.consulta-section-header h2 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.consulta-section-header p {
+  margin: 5px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 10px;
+}
+
+
+/* =========================================
+   LISTA DE PROCURADOS
+========================================= */
+
+.consulta-wanted-list {
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+.consulta-wanted-card {
+  display: grid;
+  grid-template-columns:
+    220px 1fr;
+
+  overflow: hidden;
+
+  border: 1px solid #e5eaf0;
+  border-radius: 13px;
+
+  background: #ffffff;
+}
+
+.consulta-wanted-photo {
+  min-height: 260px;
+
+  background: #eef2f7;
+}
+
+.consulta-wanted-photo img {
+  width: 100%;
+  height: 100%;
+
+  min-height: 260px;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.consulta-wanted-photo > div {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #aeb9c8;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f7f9fc,
+      #e8edf4
+    );
+}
+
+.consulta-wanted-info {
+  padding: 20px;
+}
+
+
+/* =========================================
+   TOPO DOS REGISTROS
+========================================= */
+
+.consulta-record-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+}
+
+.consulta-record-top > span:first-child {
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   FICHA PROCURADO
+========================================= */
+
+.consulta-wanted-info h3 {
+  margin: 13px 0 0;
+
+  color: #101828;
+
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.consulta-rg {
+  margin: 5px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 10px;
+}
+
+.consulta-info-row {
+  margin-top: 16px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.consulta-info-row > div {
+  padding: 12px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 8px;
+
+  background: #f8fafc;
+}
+
+.consulta-info-row span {
+  display: block;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.consulta-info-row strong {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #344054;
+
+  font-size: 10px;
+}
+
+
+/* =========================================
+   DESCRIÇÃO DE REGISTRO
+========================================= */
+
+.consulta-record-description {
+  margin-top: 12px;
+
+  padding: 13px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 9px;
+
+  background: #f8fafc;
+}
+
+.consulta-record-description > span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.consulta-record-description p {
+  margin: 0;
+
+  color: #475467;
+
+  font-size: 10px;
+  line-height: 1.6;
+
+  white-space: pre-wrap;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.consulta-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 9px;
+
+  border-radius: 7px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.consulta-status-procurado {
+  border: 1px solid #fecdca;
+
+  background: #fef3f2;
+
+  color: #b42318;
+}
+
+.consulta-status-capturado {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.consulta-status-encerrado {
+  border: 1px solid #d0d5dd;
+
+  background: #f2f4f7;
+
+  color: #667085;
+}
+
+
+/* =========================================
+   APREENSÕES
+========================================= */
+
+.consulta-seizure-list {
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+.consulta-seizure-card {
+  padding: 18px;
+
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+
+  background: #ffffff;
+}
+
+.consulta-seizure-type {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 9px;
+
+  border: 1px solid #dce7f7;
+  border-radius: 7px;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.consulta-seizure-grid {
+  margin-top: 16px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(5, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.consulta-seizure-grid > div {
+  padding: 11px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 8px;
+
+  background: #f8fafc;
+}
+
+.consulta-seizure-grid span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #98a2b3;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.consulta-seizure-grid strong {
+  color: #344054;
+
+  font-size: 9px;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   IMAGENS DE APREENSÕES
+========================================= */
+
+.consulta-images {
+  margin-top: 14px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+.consulta-images > div {
+  padding: 12px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 9px;
+
+  background: #f8fafc;
+}
+
+.consulta-images span {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.consulta-images img {
+  width: 100%;
+  height: 260px;
+
+  display: block;
+
+  border-radius: 8px;
+
+  object-fit: cover;
+
+  background: #eef2f7;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1100px) {
+  .consulta-seizure-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 900px) {
+  .consulta-page {
+    padding: 30px 22px 55px;
+  }
+
+  .consulta-header h1 {
+    font-size: 36px;
+  }
+
+  .consulta-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .consulta-wanted-card {
+    grid-template-columns: 1fr;
+  }
+
+  .consulta-wanted-photo {
+    max-height: 420px;
+  }
+
+  .consulta-wanted-photo img {
+    max-height: 420px;
+  }
+}
+
+
+@media (max-width: 650px) {
+  .consulta-page {
+    padding: 24px 15px 45px;
+  }
+
+  .consulta-container {
+    margin-top: 28px;
+  }
+
+  .consulta-header h1 {
+    font-size: 31px;
+  }
+
+  .consulta-search-panel {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .consulta-search-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .consulta-search-input {
+    padding: 8px;
+
+    flex-wrap: wrap;
+  }
+
+  .consulta-search-input input {
+    width: calc(100% - 34px);
+  }
+
+  .consulta-search-input button {
+    width: 100%;
+
+    margin: 0;
+  }
+
+  .consulta-wanted-alert {
+    align-items: flex-start;
+
+    flex-wrap: wrap;
+  }
+
+  .consulta-wanted-priority {
+    width: 100%;
+  }
+
+  .consulta-info-row,
+  .consulta-seizure-grid,
+  .consulta-images {
+    grid-template-columns: 1fr;
+  }
+
+  .consulta-wanted-list,
+  .consulta-seizure-list {
+    padding: 14px;
+  }
+
+  .consulta-wanted-info {
+    padding: 16px;
+  }
+
+  .consulta-images img {
+    height: 220px;
+  }
+}

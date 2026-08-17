@@ -1,0 +1,1636 @@
+/* =========================================
+   PÁGINA
+========================================= */
+
+.gestao-editais-page {
+  min-height: 100vh;
+  padding: 38px 42px 70px;
+  background: transparent;
+  color: #101828;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.gestao-editais-loading {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f5f7fb;
+
+  color: #667085;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.gestao-editais-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #0866f5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.gestao-editais-back:hover {
+  opacity: 0.8;
+  transform: translateX(-2px);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.gestao-editais-container {
+  width: 100%;
+  max-width: 1600px;
+
+  margin: 40px auto 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.gestao-editais-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 28px;
+
+  flex-wrap: wrap;
+}
+
+.gestao-editais-header > div > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.gestao-editais-header h1 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 44px;
+  font-weight: 800;
+
+  letter-spacing: -1.4px;
+}
+
+.gestao-editais-header p {
+  max-width: 700px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   BOTÃO NOVO EDITAL
+========================================= */
+
+.gestao-editais-new {
+  height: 54px;
+
+  padding: 0 24px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  border: 0;
+  border-radius: 10px;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 24px rgba(8, 102, 245, 0.2);
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gestao-editais-new:hover {
+  transform: translateY(-2px);
+
+  background: #075bd8;
+
+  box-shadow:
+    0 14px 28px rgba(8, 102, 245, 0.26);
+}
+
+
+/* =========================================
+   RESUMO
+========================================= */
+
+.gestao-editais-summary {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-top: 34px;
+}
+
+.gestao-editais-summary article {
+  min-height: 140px;
+
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.04);
+}
+
+.gestao-editais-summary article > div {
+  width: 46px;
+  height: 46px;
+
+  margin-bottom: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.gestao-editais-summary strong {
+  color: #101828;
+
+  font-size: 30px;
+  line-height: 1;
+}
+
+.gestao-editais-summary span {
+  margin-top: 7px;
+
+  color: #667085;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   PAINEL
+========================================= */
+
+.gestao-editais-panel {
+  margin-top: 24px;
+
+  overflow: hidden;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 17px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 30px rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================
+   HEADER DO PAINEL
+========================================= */
+
+.gestao-editais-panel-header {
+  padding: 26px 28px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  flex-wrap: wrap;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.gestao-editais-panel-header h2 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.gestao-editais-panel-header p {
+  margin: 6px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.gestao-editais-filters {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+.gestao-editais-search {
+  width: 360px;
+  height: 44px;
+
+  padding: 0 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gestao-editais-search:focus-within {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+.gestao-editais-search input {
+  width: 100%;
+  height: 100%;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.gestao-editais-search input::placeholder {
+  color: #98a2b3;
+}
+
+.gestao-editais-filters select {
+  height: 44px;
+
+  min-width: 180px;
+
+  padding: 0 13px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   TABELA
+========================================= */
+
+.gestao-editais-table-wrapper {
+  overflow-x: auto;
+}
+
+.gestao-editais-table {
+  width: 100%;
+  min-width: 1180px;
+
+  border-collapse: collapse;
+}
+
+.gestao-editais-table thead {
+  background: #f8fafc;
+}
+
+.gestao-editais-table th {
+  padding: 17px 22px;
+
+  border-bottom: 1px solid #e7ebf0;
+
+  text-align: left;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.gestao-editais-table td {
+  padding: 18px 22px;
+
+  border-bottom: 1px solid #edf0f4;
+
+  color: #475467;
+
+  font-size: 12px;
+
+  vertical-align: middle;
+}
+
+.gestao-editais-table tbody tr {
+  transition:
+    background 0.16s ease;
+}
+
+.gestao-editais-table tbody tr:hover {
+  background: #fafcff;
+}
+
+.gestao-editais-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.gestao-editais-table td > strong {
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.gestao-editais-table-sub {
+  display: block;
+
+  max-width: 360px;
+
+  margin-top: 5px;
+
+  color: #667085;
+
+  font-size: 10px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+/* =========================================
+   STATUS EDITAL
+========================================= */
+
+.gestao-editais-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 10px;
+
+  border-radius: 7px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.gestao-editais-status-rascunho {
+  border: 1px solid #fedf89;
+
+  background: #fffaeb;
+
+  color: #b54708;
+}
+
+.gestao-editais-status-publicado {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.gestao-editais-status-encerrado {
+  border: 1px solid #d0d5dd;
+
+  background: #f2f4f7;
+
+  color: #667085;
+}
+
+.gestao-editais-status-arquivado {
+  border: 1px solid #d6bbfb;
+
+  background: #f9f5ff;
+
+  color: #6941c6;
+}
+
+
+/* =========================================
+   STATUS INSCRIÇÃO
+========================================= */
+
+.gestao-editais-inscricao-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 10px;
+
+  border-radius: 7px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.gestao-editais-inscricao-pendente {
+  border: 1px solid #fedf89;
+
+  background: #fffaeb;
+
+  color: #b54708;
+}
+
+.gestao-editais-inscricao-em-analise {
+  border: 1px solid #b2ddff;
+
+  background: #eff8ff;
+
+  color: #175cd3;
+}
+
+.gestao-editais-inscricao-aprovado {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.gestao-editais-inscricao-reprovado {
+  border: 1px solid #fecdca;
+
+  background: #fef3f2;
+
+  color: #b42318;
+}
+
+
+/* =========================================
+   AÇÕES TABELA
+========================================= */
+
+.gestao-editais-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+}
+
+.gestao-editais-actions button {
+  min-height: 37px;
+
+  padding: 0 11px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  border: 1px solid #dfe5ec;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.gestao-editais-actions button:hover {
+  border-color: #b8d2ff;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+}
+
+.gestao-editais-actions button.danger {
+  width: 38px;
+
+  padding: 0;
+
+  border-color: #fecdca;
+
+  color: #b42318;
+}
+
+.gestao-editais-actions button.danger:hover {
+  background: #fef3f2;
+
+  border-color: #fda29b;
+}
+
+
+/* =========================================
+   VAZIO
+========================================= */
+
+.gestao-editais-empty {
+  min-height: 280px;
+
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  color: #98a2b3;
+
+  text-align: center;
+}
+
+.gestao-editais-empty > svg {
+  color: #0866f5;
+}
+
+.gestao-editais-empty strong {
+  color: #344054;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   MODAL OVERLAY
+========================================= */
+
+.gestao-editais-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 99999;
+
+  padding: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(15, 23, 42, 0.68);
+
+  backdrop-filter: blur(7px);
+}
+
+.gestao-editais-modal-overlay-front {
+  z-index: 100000;
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.gestao-editais-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 850px;
+  max-height: 92vh;
+
+  padding: 38px;
+
+  overflow-y: auto;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 35px 100px rgba(15, 23, 42, 0.32);
+}
+
+.gestao-editais-inscricoes-modal {
+  max-width: 900px;
+}
+
+.gestao-editais-analysis-modal {
+  max-width: 720px;
+}
+
+
+/* =========================================
+   FECHAR MODAL
+========================================= */
+
+.gestao-editais-modal-close {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #667085;
+
+  cursor: pointer;
+}
+
+.gestao-editais-modal-close:hover {
+  background: #f8fafc;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   HEADER MODAL
+========================================= */
+
+.gestao-editais-modal-label {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.gestao-editais-modal h2 {
+  margin: 8px 0 0;
+
+  padding-right: 48px;
+
+  color: #101828;
+
+  font-size: 30px;
+  font-weight: 800;
+
+  letter-spacing: -0.8px;
+}
+
+.gestao-editais-modal-description {
+  max-width: 650px;
+
+  margin: 8px 0 0;
+
+  color: #667085;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.gestao-editais-form-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 14px;
+}
+
+.gestao-editais-form-grid label,
+.gestao-editais-full-field {
+  margin-top: 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.gestao-editais-form-grid label > span,
+.gestao-editais-full-field > span {
+  color: #344054;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.gestao-editais-form-grid input,
+.gestao-editais-form-grid select,
+.gestao-editais-full-field input,
+.gestao-editais-full-field select,
+.gestao-editais-full-field textarea {
+  width: 100%;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gestao-editais-form-grid input,
+.gestao-editais-form-grid select,
+.gestao-editais-full-field input,
+.gestao-editais-full-field select {
+  height: 50px;
+
+  padding: 0 14px;
+}
+
+.gestao-editais-full-field textarea {
+  min-height: 105px;
+
+  padding: 13px 14px;
+
+  resize: vertical;
+
+  line-height: 1.6;
+}
+
+.gestao-editais-form-grid input:focus,
+.gestao-editais-form-grid select:focus,
+.gestao-editais-full-field input:focus,
+.gestao-editais-full-field select:focus,
+.gestao-editais-full-field textarea:focus {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+
+/* =========================================
+   CHECKBOX INSCRIÇÕES
+========================================= */
+
+.gestao-editais-checkbox-field > div {
+  height: 50px;
+
+  padding: 0 14px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 9px;
+
+  background: #ffffff;
+}
+
+.gestao-editais-checkbox-field input {
+  width: 16px;
+  height: 16px;
+
+  cursor: pointer;
+}
+
+.gestao-editais-checkbox-field > div > span {
+  color: #475467;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   FORM BUILDER
+========================================= */
+
+.gestao-editais-form-builder {
+  margin-top: 24px;
+
+  padding: 20px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 13px;
+
+  background: #f8fafc;
+}
+
+.gestao-editais-form-builder-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 14px;
+}
+
+.gestao-editais-form-builder-header h3 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.gestao-editais-form-builder-header p {
+  margin: 5px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+}
+
+
+/* =========================================
+   PERGUNTAS
+========================================= */
+
+.gestao-editais-questions {
+  margin-top: 16px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.gestao-editais-question {
+  padding: 12px 13px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  border: 1px solid #e4e9ef;
+  border-radius: 9px;
+
+  background: #ffffff;
+}
+
+.gestao-editais-question > div {
+  min-width: 0;
+
+  display: flex;
+  align-items: flex-start;
+
+  gap: 9px;
+}
+
+.gestao-editais-question > div > span {
+  flex-shrink: 0;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.gestao-editais-question strong {
+  display: block;
+
+  color: #344054;
+
+  font-size: 10px;
+}
+
+.gestao-editais-question small {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+}
+
+.gestao-editais-question > button {
+  width: 34px;
+  height: 34px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #fecdca;
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #b42318;
+
+  cursor: pointer;
+}
+
+.gestao-editais-question > button:hover {
+  background: #fef3f2;
+}
+
+
+/* =========================================
+   ADICIONAR PERGUNTA
+========================================= */
+
+.gestao-editais-add-question {
+  margin-top: 16px;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    160px
+    auto
+    auto;
+
+  gap: 9px;
+
+  align-items: center;
+}
+
+.gestao-editais-add-question > input,
+.gestao-editais-add-question > select {
+  width: 100%;
+  height: 44px;
+
+  padding: 0 12px;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 10px;
+}
+
+.gestao-editais-add-question > label {
+  min-height: 44px;
+
+  padding: 0 11px;
+
+  display: inline-flex;
+  align-items: center;
+
+  gap: 7px;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.gestao-editais-add-question > label input {
+  width: 14px;
+  height: 14px;
+}
+
+.gestao-editais-add-question > button {
+  height: 44px;
+
+  padding: 0 14px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  border: 0;
+  border-radius: 8px;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.gestao-editais-add-question > button:hover {
+  background: #075bd8;
+}
+
+
+/* =========================================
+   AÇÕES MODAL
+========================================= */
+
+.gestao-editais-modal-actions {
+  margin-top: 28px;
+  padding-top: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.gestao-editais-modal-actions button {
+  height: 48px;
+
+  padding: 0 21px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.gestao-editais-modal-actions button.secondary {
+  border: 1px solid #d0d5dd;
+
+  background: #ffffff;
+
+  color: #344054;
+}
+
+.gestao-editais-modal-actions button.secondary:hover {
+  background: #f8fafc;
+}
+
+.gestao-editais-modal-actions button.primary {
+  border: 0;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 8px 20px rgba(8, 102, 245, 0.17);
+}
+
+.gestao-editais-modal-actions button.primary:hover {
+  background: #075bd8;
+}
+
+.gestao-editais-modal-actions button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   INSCRIÇÕES
+========================================= */
+
+.gestao-editais-inscricoes-list {
+  margin-top: 24px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+.gestao-editais-inscricao {
+  padding: 13px 14px;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    auto
+    auto
+    auto;
+
+  align-items: center;
+
+  gap: 14px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 10px;
+
+  background: #f8fafc;
+}
+
+.gestao-editais-inscricao-user {
+  min-width: 0;
+}
+
+.gestao-editais-inscricao-user strong {
+  display: block;
+
+  color: #344054;
+
+  font-size: 11px;
+}
+
+.gestao-editais-inscricao-user span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+}
+
+.gestao-editais-inscricao-date {
+  color: #98a2b3;
+
+  font-size: 8px;
+
+  white-space: nowrap;
+}
+
+.gestao-editais-inscricao > button {
+  height: 36px;
+
+  padding: 0 11px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  border: 1px solid #dfe5ec;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.gestao-editais-inscricao > button:hover {
+  border-color: #b8d2ff;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+}
+
+
+/* =========================================
+   VAZIO INSCRIÇÕES
+========================================= */
+
+.gestao-editais-empty-inscricoes {
+  min-height: 200px;
+
+  margin-top: 24px;
+
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border: 1px dashed #d9e0e8;
+  border-radius: 10px;
+
+  background: #fafbfc;
+
+  color: #98a2b3;
+
+  text-align: center;
+}
+
+.gestao-editais-empty-inscricoes svg {
+  color: #0866f5;
+}
+
+.gestao-editais-empty-inscricoes strong {
+  color: #344054;
+
+  font-size: 13px;
+}
+
+
+/* =========================================
+   RESPOSTAS
+========================================= */
+
+.gestao-editais-responses {
+  margin-top: 24px;
+
+  padding: 18px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+
+  background: #f8fafc;
+}
+
+.gestao-editais-responses h3 {
+  margin: 0 0 14px;
+
+  color: #101828;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.gestao-editais-response {
+  padding: 12px 0;
+
+  border-bottom: 1px solid #e7ebf0;
+}
+
+.gestao-editais-response:last-child {
+  border-bottom: 0;
+}
+
+.gestao-editais-response span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.gestao-editais-response p {
+  margin: 0;
+
+  color: #344054;
+
+  font-size: 11px;
+  line-height: 1.65;
+
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.gestao-editais-no-responses {
+  padding: 20px;
+
+  border: 1px dashed #d9e0e8;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+
+  font-size: 10px;
+  text-align: center;
+}
+
+
+/* =========================================
+   BOTÕES APROVAR / REPROVAR
+========================================= */
+
+.gestao-editais-analysis-buttons {
+  margin-top: 18px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.gestao-editais-analysis-buttons button {
+  height: 44px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border-radius: 8px;
+
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.gestao-editais-analysis-buttons button.approved {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.gestao-editais-analysis-buttons button.approved:hover {
+  background: #dcfae6;
+}
+
+.gestao-editais-analysis-buttons button.rejected {
+  border: 1px solid #fecdca;
+
+  background: #fef3f2;
+
+  color: #b42318;
+}
+
+.gestao-editais-analysis-buttons button.rejected:hover {
+  background: #fee4e2;
+}
+
+
+/* =========================================
+   SCROLL MODAL
+========================================= */
+
+.gestao-editais-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.gestao-editais-modal::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.gestao-editais-modal::-webkit-scrollbar-thumb {
+  background: #d0d5dd;
+
+  border-radius: 999px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1250px) {
+  .gestao-editais-summary {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 1000px) {
+  .gestao-editais-add-question {
+    grid-template-columns:
+      1fr 1fr;
+  }
+}
+
+
+@media (max-width: 900px) {
+  .gestao-editais-page {
+    padding: 30px 22px 55px;
+  }
+
+  .gestao-editais-header h1 {
+    font-size: 36px;
+  }
+
+  .gestao-editais-panel-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gestao-editais-filters {
+    width: 100%;
+  }
+
+  .gestao-editais-search {
+    flex: 1;
+
+    width: auto;
+  }
+
+  .gestao-editais-inscricao {
+    grid-template-columns:
+      1fr auto;
+  }
+
+  .gestao-editais-inscricao-date {
+    grid-column: 1 / 2;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .gestao-editais-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gestao-editais-add-question {
+    grid-template-columns: 1fr;
+  }
+
+  .gestao-editais-inscricao {
+    grid-template-columns: 1fr;
+  }
+
+  .gestao-editais-inscricao-date {
+    grid-column: auto;
+  }
+
+  .gestao-editais-inscricao > button {
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 650px) {
+  .gestao-editais-page {
+    padding: 24px 15px 45px;
+  }
+
+  .gestao-editais-container {
+    margin-top: 28px;
+  }
+
+  .gestao-editais-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gestao-editais-header h1 {
+    font-size: 31px;
+  }
+
+  .gestao-editais-new {
+    width: 100%;
+  }
+
+  .gestao-editais-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .gestao-editais-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .gestao-editais-search,
+  .gestao-editais-filters select {
+    width: 100%;
+  }
+
+  .gestao-editais-modal-overlay {
+    padding: 14px;
+  }
+
+  .gestao-editais-modal {
+    padding: 30px 20px;
+  }
+
+  .gestao-editais-modal h2 {
+    font-size: 25px;
+  }
+
+  .gestao-editais-modal-actions {
+    flex-direction: column;
+  }
+
+  .gestao-editais-modal-actions button {
+    width: 100%;
+  }
+
+  .gestao-editais-analysis-buttons {
+    grid-template-columns: 1fr;
+  }
+}

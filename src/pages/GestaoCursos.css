@@ -1,0 +1,1244 @@
+/* =========================================
+   PÁGINA
+========================================= */
+
+.gestao-cursos-page {
+  min-height: 100vh;
+  padding: 38px 42px 70px;
+
+  background: transparent;
+  color: #101828;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.gestao-cursos-loading {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f5f7fb;
+
+  color: #667085;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.gestao-cursos-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #0866f5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.gestao-cursos-back:hover {
+  opacity: 0.8;
+  transform: translateX(-2px);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.gestao-cursos-container {
+  width: 100%;
+  max-width: 1600px;
+
+  margin: 40px auto 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.gestao-cursos-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 28px;
+
+  flex-wrap: wrap;
+}
+
+.gestao-cursos-header > div > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.gestao-cursos-header h1 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 44px;
+  font-weight: 800;
+
+  letter-spacing: -1.4px;
+}
+
+.gestao-cursos-header p {
+  max-width: 700px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   BOTÃO NOVO CURSO
+========================================= */
+
+.gestao-cursos-new {
+  height: 54px;
+
+  padding: 0 24px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  border: 0;
+  border-radius: 10px;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 24px rgba(8, 102, 245, 0.2);
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gestao-cursos-new:hover {
+  transform: translateY(-2px);
+
+  background: #075bd8;
+
+  box-shadow:
+    0 14px 28px rgba(8, 102, 245, 0.26);
+}
+
+
+/* =========================================
+   RESUMO
+========================================= */
+
+.gestao-cursos-summary {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-top: 34px;
+}
+
+.gestao-cursos-summary article {
+  min-height: 140px;
+
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.04);
+}
+
+.gestao-cursos-summary article > div {
+  width: 46px;
+  height: 46px;
+
+  margin-bottom: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.gestao-cursos-summary strong {
+  color: #101828;
+
+  font-size: 30px;
+  line-height: 1;
+}
+
+.gestao-cursos-summary span {
+  margin-top: 7px;
+
+  color: #667085;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   PAINEL
+========================================= */
+
+.gestao-cursos-panel {
+  margin-top: 24px;
+
+  overflow: hidden;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 17px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 30px rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================
+   HEADER DO PAINEL
+========================================= */
+
+.gestao-cursos-panel-header {
+  padding: 26px 28px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  flex-wrap: wrap;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.gestao-cursos-panel-header h2 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.gestao-cursos-panel-header p {
+  margin: 6px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.gestao-cursos-filters {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+.gestao-cursos-search {
+  width: 360px;
+  height: 44px;
+
+  padding: 0 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gestao-cursos-search:focus-within {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+.gestao-cursos-search input {
+  width: 100%;
+  height: 100%;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.gestao-cursos-search input::placeholder {
+  color: #98a2b3;
+}
+
+.gestao-cursos-filters select {
+  height: 44px;
+
+  min-width: 185px;
+
+  padding: 0 13px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   TABELA
+========================================= */
+
+.gestao-cursos-table-wrapper {
+  overflow-x: auto;
+}
+
+.gestao-cursos-table {
+  width: 100%;
+  min-width: 1200px;
+
+  border-collapse: collapse;
+}
+
+.gestao-cursos-table thead {
+  background: #f8fafc;
+}
+
+.gestao-cursos-table th {
+  padding: 17px 22px;
+
+  border-bottom: 1px solid #e7ebf0;
+
+  text-align: left;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.gestao-cursos-table td {
+  padding: 18px 22px;
+
+  border-bottom: 1px solid #edf0f4;
+
+  color: #475467;
+
+  font-size: 12px;
+
+  vertical-align: middle;
+}
+
+.gestao-cursos-table tbody tr {
+  transition:
+    background 0.16s ease;
+}
+
+.gestao-cursos-table tbody tr:hover {
+  background: #fafcff;
+}
+
+.gestao-cursos-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.gestao-cursos-table td > strong {
+  color: #101828;
+}
+
+.gestao-cursos-table-sub {
+  display: block;
+
+  max-width: 360px;
+
+  margin-top: 4px;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gestao-cursos-code {
+  color: #0866f5 !important;
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.gestao-cursos-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 10px;
+
+  border-radius: 7px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.gestao-cursos-status-disponivel {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.gestao-cursos-status-em-andamento {
+  border: 1px solid #b2ddff;
+
+  background: #eff8ff;
+
+  color: #175cd3;
+}
+
+.gestao-cursos-status-encerrado {
+  border: 1px solid #d0d5dd;
+
+  background: #f2f4f7;
+
+  color: #667085;
+}
+
+
+/* =========================================
+   SITUAÇÃO PARTICIPANTE
+========================================= */
+
+.gestao-cursos-situacao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 10px;
+
+  border-radius: 7px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.gestao-cursos-situacao-matriculado {
+  border: 1px solid #b2ddff;
+
+  background: #eff8ff;
+
+  color: #175cd3;
+}
+
+.gestao-cursos-situacao-concluido {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.gestao-cursos-situacao-reprovado {
+  border: 1px solid #fecdca;
+
+  background: #fef3f2;
+
+  color: #b42318;
+}
+
+
+/* =========================================
+   AÇÕES DA TABELA
+========================================= */
+
+.gestao-cursos-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+}
+
+.gestao-cursos-actions button {
+  min-height: 37px;
+
+  padding: 0 11px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  border: 1px solid #dfe5ec;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.gestao-cursos-actions button:hover {
+  border-color: #b8d2ff;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+}
+
+.gestao-cursos-actions button.danger {
+  width: 38px;
+
+  padding: 0;
+
+  border-color: #fecdca;
+
+  color: #b42318;
+}
+
+.gestao-cursos-actions button.danger:hover {
+  background: #fef3f2;
+
+  border-color: #fda29b;
+}
+
+
+/* =========================================
+   VAZIO
+========================================= */
+
+.gestao-cursos-empty {
+  min-height: 280px;
+
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  color: #98a2b3;
+
+  text-align: center;
+}
+
+.gestao-cursos-empty > svg {
+  color: #0866f5;
+}
+
+.gestao-cursos-empty strong {
+  color: #344054;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   MODAL OVERLAY
+========================================= */
+
+.gestao-cursos-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 99999;
+
+  padding: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(15, 23, 42, 0.68);
+
+  backdrop-filter: blur(7px);
+}
+
+.gestao-cursos-modal-overlay-front {
+  z-index: 100000;
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.gestao-cursos-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 760px;
+  max-height: 92vh;
+
+  padding: 38px;
+
+  overflow-y: auto;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 35px 100px rgba(15, 23, 42, 0.32);
+}
+
+.gestao-cursos-participants-modal {
+  max-width: 880px;
+}
+
+.gestao-cursos-small-modal {
+  max-width: 610px;
+}
+
+
+/* =========================================
+   FECHAR MODAL
+========================================= */
+
+.gestao-cursos-modal-close {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #667085;
+
+  cursor: pointer;
+}
+
+.gestao-cursos-modal-close:hover {
+  background: #f8fafc;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   CABEÇALHO MODAL
+========================================= */
+
+.gestao-cursos-modal-label {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.gestao-cursos-modal h2 {
+  margin: 8px 0 0;
+
+  padding-right: 45px;
+
+  color: #101828;
+
+  font-size: 30px;
+  font-weight: 800;
+
+  letter-spacing: -0.8px;
+}
+
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.gestao-cursos-form-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 14px;
+}
+
+.gestao-cursos-form-grid label,
+.gestao-cursos-full-field {
+  margin-top: 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.gestao-cursos-form-grid label > span,
+.gestao-cursos-full-field > span {
+  color: #344054;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.gestao-cursos-form-grid input,
+.gestao-cursos-form-grid select,
+.gestao-cursos-full-field input,
+.gestao-cursos-full-field select,
+.gestao-cursos-full-field textarea {
+  width: 100%;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gestao-cursos-form-grid input,
+.gestao-cursos-form-grid select,
+.gestao-cursos-full-field input,
+.gestao-cursos-full-field select {
+  height: 50px;
+
+  padding: 0 14px;
+}
+
+.gestao-cursos-full-field textarea {
+  min-height: 100px;
+
+  padding: 13px 14px;
+
+  resize: vertical;
+
+  line-height: 1.6;
+}
+
+.gestao-cursos-form-grid input:focus,
+.gestao-cursos-form-grid select:focus,
+.gestao-cursos-full-field input:focus,
+.gestao-cursos-full-field select:focus,
+.gestao-cursos-full-field textarea:focus {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+
+/* =========================================
+   AÇÕES DO MODAL
+========================================= */
+
+.gestao-cursos-modal-actions {
+  margin-top: 28px;
+  padding-top: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.gestao-cursos-modal-actions button {
+  height: 48px;
+
+  padding: 0 21px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.gestao-cursos-modal-actions button.secondary {
+  border: 1px solid #d0d5dd;
+
+  background: #ffffff;
+
+  color: #344054;
+}
+
+.gestao-cursos-modal-actions button.secondary:hover {
+  background: #f8fafc;
+}
+
+.gestao-cursos-modal-actions button.primary {
+  border: 0;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 8px 20px rgba(8, 102, 245, 0.17);
+}
+
+.gestao-cursos-modal-actions button.primary:hover {
+  background: #075bd8;
+}
+
+.gestao-cursos-modal-actions button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   PARTICIPANTES - HEADER
+========================================= */
+
+.gestao-cursos-participants-header {
+  margin-top: 25px;
+  padding-bottom: 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 14px;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.gestao-cursos-participants-header > span {
+  color: #667085;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.gestao-cursos-participants-header button {
+  height: 40px;
+
+  padding: 0 14px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border: 0;
+  border-radius: 8px;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.gestao-cursos-participants-header button:hover {
+  background: #075bd8;
+}
+
+
+/* =========================================
+   LISTA DE PARTICIPANTES
+========================================= */
+
+.gestao-cursos-participants-list {
+  margin-top: 14px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+.gestao-cursos-participant {
+  padding: 13px 14px;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    auto
+    auto;
+
+  align-items: center;
+
+  gap: 14px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 10px;
+
+  background: #f8fafc;
+}
+
+.gestao-cursos-participant > div:first-child {
+  min-width: 0;
+}
+
+.gestao-cursos-participant strong {
+  display: block;
+
+  color: #344054;
+
+  font-size: 11px;
+}
+
+.gestao-cursos-participant > div:first-child > span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+}
+
+
+/* =========================================
+   AÇÕES PARTICIPANTE
+========================================= */
+
+.gestao-cursos-participant-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+}
+
+.gestao-cursos-participant-actions button {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #dfe5ec;
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  cursor: pointer;
+}
+
+.gestao-cursos-participant-actions button:hover {
+  border-color: #b8d2ff;
+
+  color: #0866f5;
+}
+
+.gestao-cursos-participant-actions button.danger {
+  border-color: #fecdca;
+
+  color: #b42318;
+}
+
+.gestao-cursos-participant-actions button.danger:hover {
+  background: #fef3f2;
+}
+
+
+/* =========================================
+   SEM PARTICIPANTES
+========================================= */
+
+.gestao-cursos-empty-participants {
+  min-height: 130px;
+
+  margin-top: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px dashed #d9e0e8;
+  border-radius: 10px;
+
+  background: #fafbfc;
+
+  color: #98a2b3;
+
+  font-size: 10px;
+}
+
+
+/* =========================================
+   SCROLL DO MODAL
+========================================= */
+
+.gestao-cursos-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.gestao-cursos-modal::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.gestao-cursos-modal::-webkit-scrollbar-thumb {
+  background: #d0d5dd;
+
+  border-radius: 999px;
+}
+
+
+/* =========================================
+   RESPONSIVO
+========================================= */
+
+@media (max-width: 1250px) {
+  .gestao-cursos-summary {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 900px) {
+  .gestao-cursos-page {
+    padding: 30px 22px 55px;
+  }
+
+  .gestao-cursos-header h1 {
+    font-size: 36px;
+  }
+
+  .gestao-cursos-panel-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gestao-cursos-filters {
+    width: 100%;
+  }
+
+  .gestao-cursos-search {
+    flex: 1;
+
+    width: auto;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .gestao-cursos-participant {
+    grid-template-columns: 1fr;
+  }
+
+  .gestao-cursos-participant-actions {
+    justify-content: flex-end;
+  }
+}
+
+
+@media (max-width: 650px) {
+  .gestao-cursos-page {
+    padding: 24px 15px 45px;
+  }
+
+  .gestao-cursos-container {
+    margin-top: 28px;
+  }
+
+  .gestao-cursos-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gestao-cursos-header h1 {
+    font-size: 31px;
+  }
+
+  .gestao-cursos-new {
+    width: 100%;
+  }
+
+  .gestao-cursos-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .gestao-cursos-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .gestao-cursos-search,
+  .gestao-cursos-filters select {
+    width: 100%;
+  }
+
+  .gestao-cursos-modal-overlay {
+    padding: 14px;
+  }
+
+  .gestao-cursos-modal {
+    padding: 30px 20px;
+  }
+
+  .gestao-cursos-modal h2 {
+    font-size: 26px;
+  }
+
+  .gestao-cursos-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gestao-cursos-modal-actions {
+    flex-direction: column;
+  }
+
+  .gestao-cursos-modal-actions button {
+    width: 100%;
+  }
+
+  .gestao-cursos-participants-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gestao-cursos-participants-header button {
+    width: 100%;
+  }
+
+  .gestao-cursos-actions {
+    flex-wrap: wrap;
+  }
+}

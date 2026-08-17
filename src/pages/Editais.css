@@ -1,0 +1,1691 @@
+/* =========================================
+   PÁGINA
+========================================= */
+
+.editais-page {
+  min-height: 100vh;
+  padding: 38px 42px 70px;
+
+  background: transparent;
+  color: #101828;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.editais-loading {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f5f7fb;
+
+  color: #667085;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.editais-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  border: 0;
+  background: transparent;
+
+  color: #0866f5;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.editais-back:hover {
+  opacity: 0.8;
+  transform: translateX(-2px);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.editais-container {
+  width: 100%;
+  max-width: 1600px;
+
+  margin: 40px auto 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.editais-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  flex-wrap: wrap;
+}
+
+.editais-header > div > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.editais-header h1 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 44px;
+  font-weight: 800;
+
+  letter-spacing: -1.4px;
+}
+
+.editais-header p {
+  max-width: 720px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   RESUMO
+========================================= */
+
+.editais-summary {
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-top: 34px;
+}
+
+.editais-summary article {
+  min-height: 132px;
+
+  padding: 22px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.04);
+}
+
+.editais-summary-icon {
+  width: 52px;
+  height: 52px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.editais-summary article strong {
+  display: block;
+
+  color: #101828;
+
+  font-size: 31px;
+  line-height: 1;
+}
+
+.editais-summary article span {
+  display: block;
+
+  margin-top: 7px;
+
+  color: #667085;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   ABAS
+========================================= */
+
+.editais-tabs {
+  margin-top: 24px;
+
+  display: inline-flex;
+  align-items: center;
+
+  gap: 4px;
+
+  padding: 4px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 10px;
+
+  background: #ffffff;
+}
+
+.editais-tabs button {
+  height: 40px;
+
+  padding: 0 18px;
+
+  border: 0;
+  border-radius: 7px;
+
+  background: transparent;
+
+  color: #667085;
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.editais-tabs button:hover {
+  background: #f8fafc;
+}
+
+.editais-tabs button.active {
+  background: #0866f5;
+
+  color: #ffffff;
+}
+
+
+/* =========================================
+   PAINEL
+========================================= */
+
+.editais-panel {
+  margin-top: 18px;
+
+  overflow: hidden;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 17px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 30px rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================
+   HEADER DO PAINEL
+========================================= */
+
+.editais-panel-header {
+  padding: 26px 28px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  flex-wrap: wrap;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.editais-panel-header h2 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.editais-panel-header p {
+  margin: 6px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.editais-filters {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+.editais-search {
+  width: 360px;
+  height: 44px;
+
+  padding: 0 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.editais-search:focus-within {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+.editais-search input {
+  width: 100%;
+  height: 100%;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.editais-search input::placeholder {
+  color: #98a2b3;
+}
+
+.editais-filters select {
+  height: 44px;
+
+  min-width: 190px;
+
+  padding: 0 13px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   GRID
+========================================= */
+
+.editais-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+
+  padding: 24px 28px 28px;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.editais-card {
+  min-height: 365px;
+
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  border: 1px solid #e4e9ef;
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 6px 22px rgba(15, 23, 42, 0.03);
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.editais-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #cfd8e6;
+
+  box-shadow:
+    0 14px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =========================================
+   TOPO DO CARD
+========================================= */
+
+.editais-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+}
+
+.editais-card-icon {
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+
+/* =========================================
+   CÓDIGO
+========================================= */
+
+.editais-card-code {
+  margin-top: 18px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  flex-wrap: wrap;
+
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.6px;
+}
+
+.editais-card-code > span {
+  padding: 4px 7px;
+
+  border-radius: 5px;
+
+  background: #f2f4f7;
+
+  color: #667085;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   TÍTULO
+========================================= */
+
+.editais-card h3 {
+  margin: 9px 0 0;
+
+  color: #101828;
+
+  font-size: 17px;
+  font-weight: 800;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================
+   DESCRIÇÃO
+========================================= */
+
+.editais-card-description {
+  min-height: 58px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 10px;
+  line-height: 1.65;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   DATAS
+========================================= */
+
+.editais-card-dates {
+  margin-top: 16px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 9px;
+}
+
+.editais-card-dates > div {
+  min-width: 0;
+
+  padding: 11px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 9px;
+
+  background: #f8fafc;
+
+  color: #0866f5;
+}
+
+.editais-card-dates > div > span {
+  min-width: 0;
+}
+
+.editais-card-dates small {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: #98a2b3;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.editais-card-dates strong {
+  display: block;
+
+  color: #344054;
+
+  font-size: 8px;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.editais-card-footer {
+  margin-top: auto;
+  padding-top: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.editais-card-footer button {
+  height: 36px;
+
+  padding: 0 11px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 5px;
+
+  border: 1px solid #dfe5ec;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.editais-card-footer button:hover {
+  border-color: #b8d2ff;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+}
+
+
+/* =========================================
+   REGISTRO NO CARD
+========================================= */
+
+.editais-card-registration {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 5px;
+
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.editais-card-registration.open {
+  color: #027a48;
+}
+
+.editais-card-registration.registered {
+  color: #175cd3;
+}
+
+.editais-card-registration.closed {
+  color: #98a2b3;
+}
+
+
+/* =========================================
+   STATUS EDITAL
+========================================= */
+
+.editais-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 10px;
+
+  border-radius: 7px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.editais-status-publicado {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.editais-status-encerrado {
+  border: 1px solid #d0d5dd;
+
+  background: #f2f4f7;
+
+  color: #667085;
+}
+
+.editais-status-arquivado {
+  border: 1px solid #d0d5dd;
+
+  background: #f9fafb;
+
+  color: #667085;
+}
+
+.editais-status-rascunho {
+  border: 1px solid #fedf89;
+
+  background: #fffaeb;
+
+  color: #b54708;
+}
+
+
+/* =========================================
+   VAZIO
+========================================= */
+
+.editais-empty {
+  min-height: 290px;
+
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  color: #98a2b3;
+
+  text-align: center;
+}
+
+.editais-empty > svg {
+  margin-bottom: 8px;
+
+  color: #0866f5;
+}
+
+.editais-empty strong {
+  color: #344054;
+
+  font-size: 14px;
+}
+
+.editais-empty p {
+  max-width: 420px;
+
+  margin: 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   MINHAS INSCRIÇÕES
+========================================= */
+
+.editais-inscricoes-list {
+  padding: 24px 28px 28px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.editais-inscricao-card {
+  padding: 18px;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(320px, auto);
+
+  gap: 20px;
+
+  align-items: center;
+
+  border: 1px solid #e4e9ef;
+  border-radius: 13px;
+
+  background: #ffffff;
+}
+
+.editais-inscricao-main {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  min-width: 0;
+}
+
+.editais-inscricao-icon {
+  width: 48px;
+  height: 48px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.editais-inscricao-main > div:last-child {
+  min-width: 0;
+}
+
+.editais-inscricao-main span {
+  color: #0866f5;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 0.5px;
+}
+
+.editais-inscricao-main h3 {
+  margin: 5px 0 0;
+
+  color: #101828;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.editais-inscricao-main p {
+  margin: 5px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+}
+
+.editais-inscricao-info {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 9px;
+}
+
+.editais-inscricao-info > div {
+  padding: 10px 12px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 8px;
+
+  background: #f8fafc;
+}
+
+.editais-inscricao-info > div > span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #98a2b3;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.editais-inscricao-info strong {
+  color: #344054;
+
+  font-size: 9px;
+}
+
+.editais-inscricao-observation {
+  grid-column: 1 / -1;
+}
+
+
+/* =========================================
+   STATUS INSCRIÇÃO
+========================================= */
+
+.editais-inscricao-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 9px;
+
+  border-radius: 6px;
+
+  font-size: 8px !important;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.editais-inscricao-pendente {
+  border: 1px solid #fedf89;
+
+  background: #fffaeb;
+
+  color: #b54708 !important;
+}
+
+.editais-inscricao-em-analise {
+  border: 1px solid #b2ddff;
+
+  background: #eff8ff;
+
+  color: #175cd3 !important;
+}
+
+.editais-inscricao-aprovado {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48 !important;
+}
+
+.editais-inscricao-reprovado {
+  border: 1px solid #fecdca;
+
+  background: #fef3f2;
+
+  color: #b42318 !important;
+}
+
+
+/* =========================================
+   MODAL OVERLAY
+========================================= */
+
+.editais-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 99999;
+
+  padding: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(15, 23, 42, 0.68);
+
+  backdrop-filter: blur(7px);
+}
+
+.editais-modal-overlay-front {
+  z-index: 100000;
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.editais-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 850px;
+  max-height: 92vh;
+
+  padding: 38px;
+
+  overflow-y: auto;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 35px 100px rgba(15, 23, 42, 0.32);
+}
+
+.editais-application-modal {
+  max-width: 720px;
+}
+
+
+/* =========================================
+   FECHAR MODAL
+========================================= */
+
+.editais-modal-close {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #667085;
+
+  cursor: pointer;
+}
+
+.editais-modal-close:hover {
+  background: #f8fafc;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   CABEÇALHO MODAL
+========================================= */
+
+.editais-modal-heading {
+  padding-right: 50px;
+}
+
+.editais-modal-heading > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.editais-modal-heading h2 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 30px;
+  font-weight: 800;
+
+  letter-spacing: -0.8px;
+  line-height: 1.3;
+}
+
+.editais-modal-heading > p {
+  margin: 9px 0 0;
+
+  max-width: 620px;
+
+  color: #667085;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.editais-modal-heading-bottom {
+  margin-top: 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+.editais-modal-heading-bottom > span:first-child {
+  color: #667085;
+
+  font-size: 9px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   INFO MODAL
+========================================= */
+
+.editais-modal-info {
+  margin-top: 24px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.editais-modal-info > div {
+  padding: 13px 14px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 9px;
+
+  background: #f8fafc;
+}
+
+.editais-modal-info span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #98a2b3;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.editais-modal-info strong {
+  color: #344054;
+
+  font-size: 9px;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   RESUMO MODAL
+========================================= */
+
+.editais-modal-summary {
+  margin-top: 16px;
+
+  padding: 17px;
+
+  border: 1px solid #dbe9ff;
+  border-radius: 10px;
+
+  background: #f5f9ff;
+}
+
+.editais-modal-summary > span {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #0866f5;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.editais-modal-summary p {
+  margin: 0;
+
+  color: #475467;
+
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   CONTEÚDO DO EDITAL
+========================================= */
+
+.editais-modal-content {
+  margin-top: 16px;
+
+  padding: 20px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 11px;
+
+  background: #ffffff;
+}
+
+.editais-modal-content > span {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.editais-modal-content p {
+  margin: 0;
+
+  color: #344054;
+
+  font-size: 11px;
+  line-height: 1.8;
+
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   AÇÕES MODAL
+========================================= */
+
+.editais-modal-actions {
+  margin-top: 24px;
+  padding-top: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.editais-modal-actions button {
+  min-height: 46px;
+
+  padding: 0 18px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.editais-external-button {
+  border: 1px solid #d0d5dd;
+
+  background: #ffffff;
+
+  color: #344054;
+}
+
+.editais-external-button:hover {
+  background: #f8fafc;
+}
+
+.editais-apply-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border: 0;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 8px 20px rgba(8, 102, 245, 0.17);
+}
+
+.editais-apply-button:hover {
+  background: #075bd8;
+}
+
+.editais-registered-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.editais-closed-button {
+  border: 1px solid #d0d5dd;
+
+  background: #f2f4f7;
+
+  color: #98a2b3;
+}
+
+.editais-modal-actions button:disabled {
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   FORMULÁRIO INSCRIÇÃO
+========================================= */
+
+.editais-application-fields {
+  margin-top: 24px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+.editais-field {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.editais-field > span {
+  color: #344054;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.editais-field input,
+.editais-field textarea {
+  width: 100%;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.editais-field input {
+  height: 50px;
+
+  padding: 0 14px;
+}
+
+.editais-field textarea {
+  min-height: 105px;
+
+  padding: 13px 14px;
+
+  resize: vertical;
+
+  line-height: 1.6;
+}
+
+.editais-field input:focus,
+.editais-field textarea:focus {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+
+/* =========================================
+   INSCRIÇÃO SEM CAMPOS
+========================================= */
+
+.editais-application-empty {
+  min-height: 180px;
+
+  margin-top: 24px;
+
+  padding: 24px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border: 1px dashed #d9e0e8;
+  border-radius: 10px;
+
+  background: #fafbfc;
+
+  color: #98a2b3;
+
+  text-align: center;
+}
+
+.editais-application-empty svg {
+  color: #0866f5;
+}
+
+.editais-application-empty strong {
+  color: #344054;
+
+  font-size: 12px;
+}
+
+.editais-application-empty p {
+  max-width: 400px;
+
+  margin: 0;
+
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   AÇÕES INSCRIÇÃO
+========================================= */
+
+.editais-application-actions {
+  margin-top: 26px;
+  padding-top: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.editais-application-actions button {
+  height: 48px;
+
+  padding: 0 20px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.editais-cancel-button {
+  border: 1px solid #d0d5dd;
+
+  background: #ffffff;
+
+  color: #344054;
+}
+
+.editais-cancel-button:hover {
+  background: #f8fafc;
+}
+
+.editais-confirm-button {
+  border: 0;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 8px 20px rgba(8, 102, 245, 0.17);
+}
+
+.editais-confirm-button:hover {
+  background: #075bd8;
+}
+
+.editais-application-actions button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   SCROLL
+========================================= */
+
+.editais-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.editais-modal::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.editais-modal::-webkit-scrollbar-thumb {
+  background: #d0d5dd;
+
+  border-radius: 999px;
+}
+
+
+/* =========================================
+   RESPONSIVO
+========================================= */
+
+@media (max-width: 1250px) {
+  .editais-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 950px) {
+  .editais-page {
+    padding: 30px 22px 55px;
+  }
+
+  .editais-header h1 {
+    font-size: 36px;
+  }
+
+  .editais-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .editais-panel-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .editais-filters {
+    width: 100%;
+  }
+
+  .editais-search {
+    flex: 1;
+
+    width: auto;
+  }
+
+  .editais-inscricao-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .editais-grid {
+    grid-template-columns: 1fr;
+
+    padding:
+      20px
+      16px
+      22px;
+  }
+
+  .editais-inscricoes-list {
+    padding:
+      20px
+      16px
+      22px;
+  }
+
+  .editais-modal-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 650px) {
+  .editais-page {
+    padding: 24px 15px 45px;
+  }
+
+  .editais-container {
+    margin-top: 28px;
+  }
+
+  .editais-header h1 {
+    font-size: 31px;
+  }
+
+  .editais-tabs {
+    width: 100%;
+  }
+
+  .editais-tabs button {
+    flex: 1;
+
+    padding: 0 10px;
+  }
+
+  .editais-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .editais-search,
+  .editais-filters select {
+    width: 100%;
+  }
+
+  .editais-card-dates {
+    grid-template-columns: 1fr;
+  }
+
+  .editais-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .editais-card-footer button {
+    width: 100%;
+  }
+
+  .editais-inscricao-info {
+    grid-template-columns: 1fr;
+  }
+
+  .editais-inscricao-observation {
+    grid-column: auto;
+  }
+
+  .editais-modal-overlay {
+    padding: 14px;
+  }
+
+  .editais-modal {
+    padding: 30px 20px;
+  }
+
+  .editais-modal-heading {
+    padding-right: 42px;
+  }
+
+  .editais-modal-heading h2 {
+    font-size: 25px;
+  }
+
+  .editais-modal-actions,
+  .editais-application-actions {
+    flex-direction: column;
+  }
+
+  .editais-modal-actions button,
+  .editais-application-actions button {
+    width: 100%;
+  }
+}

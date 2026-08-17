@@ -1,0 +1,728 @@
+/* =========================================
+   PÁGINA
+========================================= */
+
+.efetivo-page {
+  min-height: 100vh;
+  padding: 38px 42px 70px;
+
+  background: transparent;
+  color: #101828;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.efetivo-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #0866f5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.efetivo-back:hover {
+  opacity: 0.8;
+  transform: translateX(-2px);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.efetivo-container {
+  width: 100%;
+  max-width: 1600px;
+
+  margin: 40px auto 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.efetivo-header > div > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.efetivo-header h1 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 44px;
+  font-weight: 800;
+
+  letter-spacing: -1.4px;
+}
+
+.efetivo-header p {
+  max-width: 700px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   RESUMO
+========================================= */
+
+.efetivo-summary {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-top: 34px;
+}
+
+.efetivo-summary-card {
+  min-height: 140px;
+
+  padding: 22px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.04);
+}
+
+.efetivo-summary-icon {
+  width: 52px;
+  height: 52px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.efetivo-summary-card strong {
+  display: block;
+
+  color: #101828;
+
+  font-size: 32px;
+  line-height: 1;
+}
+
+.efetivo-summary-card span {
+  display: block;
+
+  margin-top: 7px;
+
+  color: #667085;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   PAINEL
+========================================= */
+
+.efetivo-panel {
+  margin-top: 24px;
+
+  padding-bottom: 28px;
+
+  overflow: hidden;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 17px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 30px rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================
+   HEADER DA LISTA
+========================================= */
+
+.efetivo-panel-header {
+  padding: 26px 28px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  flex-wrap: wrap;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.efetivo-panel-header h2 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.efetivo-panel-header p {
+  margin: 6px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.efetivo-filters {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+
+/* =========================================
+   BUSCA
+========================================= */
+
+.efetivo-search {
+  width: 350px;
+  height: 44px;
+
+  padding: 0 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.efetivo-search:focus-within {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+.efetivo-search input {
+  width: 100%;
+  height: 100%;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.efetivo-search input::placeholder {
+  color: #98a2b3;
+}
+
+
+/* =========================================
+   SELECT
+========================================= */
+
+.efetivo-select {
+  height: 44px;
+
+  min-width: 180px;
+
+  padding: 0 13px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.efetivo-select:focus {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+
+/* =========================================
+   GRID
+========================================= */
+
+.efetivo-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+
+  padding: 24px 28px 0;
+}
+
+
+/* =========================================
+   CARD DO POLICIAL
+========================================= */
+
+.efetivo-card {
+  padding: 20px;
+
+  border: 1px solid #e4e9ef;
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 6px 22px rgba(15, 23, 42, 0.03);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.efetivo-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #cfd8e6;
+
+  box-shadow:
+    0 14px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =========================================
+   TOPO DO CARD
+========================================= */
+
+.efetivo-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 14px;
+}
+
+
+/* =========================================
+   AVATAR
+========================================= */
+
+.efetivo-avatar,
+.efetivo-avatar-placeholder {
+  width: 62px;
+  height: 62px;
+
+  flex-shrink: 0;
+
+  border-radius: 14px;
+}
+
+.efetivo-avatar {
+  display: block;
+
+  object-fit: cover;
+
+  border: 1px solid #e3e8ef;
+
+  background: #eef2f7;
+}
+
+.efetivo-avatar-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #edf4ff,
+      #dceaff
+    );
+
+  color: #0866f5;
+
+  font-size: 22px;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   IDENTIDADE
+========================================= */
+
+.efetivo-card-identity {
+  margin-top: 16px;
+}
+
+.efetivo-card-identity h3 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 17px;
+  font-weight: 800;
+
+  line-height: 1.3;
+
+  overflow-wrap: anywhere;
+}
+
+.efetivo-card-identity > span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #98a2b3;
+
+  font-size: 10px;
+}
+
+
+/* =========================================
+   DADOS
+========================================= */
+
+.efetivo-card-details {
+  margin-top: 18px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 9px;
+}
+
+.efetivo-card-details > div {
+  min-width: 0;
+
+  padding: 11px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 9px;
+
+  background: #f8fafc;
+}
+
+.efetivo-card-details span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #98a2b3;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.efetivo-card-details strong {
+  display: block;
+
+  color: #344054;
+
+  font-size: 9px;
+  font-weight: 750;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.efetivo-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  padding: 7px 9px;
+
+  border-radius: 7px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.efetivo-status-dot {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+
+/* =========================================
+   ATIVO
+========================================= */
+
+.efetivo-status-ativo {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+
+/* =========================================
+   AUSENTE
+========================================= */
+
+.efetivo-status-ausente {
+  border: 1px solid #fedf89;
+
+  background: #fffaeb;
+
+  color: #b54708;
+}
+
+
+/* =========================================
+   AFASTADO
+========================================= */
+
+.efetivo-status-afastado {
+  border: 1px solid #fecdca;
+
+  background: #fef3f2;
+
+  color: #b42318;
+}
+
+
+/* =========================================
+   INATIVO
+========================================= */
+
+.efetivo-status-inativo {
+  border: 1px solid #d0d5dd;
+
+  background: #f2f4f7;
+
+  color: #667085;
+}
+
+
+/* =========================================
+   ESTADO VAZIO
+========================================= */
+
+.efetivo-empty {
+  min-height: 300px;
+
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  color: #98a2b3;
+
+  text-align: center;
+}
+
+.efetivo-empty > svg {
+  margin-bottom: 8px;
+
+  color: #0866f5;
+}
+
+.efetivo-empty strong {
+  color: #344054;
+
+  font-size: 14px;
+}
+
+.efetivo-empty p {
+  max-width: 420px;
+
+  margin: 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1250px) {
+  .efetivo-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .efetivo-summary {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 900px) {
+  .efetivo-page {
+    padding: 30px 22px 55px;
+  }
+
+  .efetivo-header h1 {
+    font-size: 36px;
+  }
+
+  .efetivo-panel-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .efetivo-filters {
+    width: 100%;
+  }
+
+  .efetivo-search {
+    flex: 1;
+
+    width: auto;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .efetivo-grid {
+    grid-template-columns: 1fr;
+
+    padding: 20px 16px 0;
+  }
+
+  .efetivo-card-details {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 650px) {
+  .efetivo-page {
+    padding: 24px 15px 45px;
+  }
+
+  .efetivo-container {
+    margin-top: 28px;
+  }
+
+  .efetivo-header h1 {
+    font-size: 31px;
+  }
+
+  .efetivo-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .efetivo-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .efetivo-search,
+  .efetivo-select {
+    width: 100%;
+  }
+
+  .efetivo-card {
+    padding: 17px;
+  }
+}

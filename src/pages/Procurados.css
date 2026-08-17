@@ -1,0 +1,1400 @@
+/* =========================================
+   PÁGINA
+========================================= */
+
+.procurados-page {
+  min-height: 100vh;
+  padding: 38px 42px 70px;
+
+  background: transparent;
+  color: #101828;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.procurados-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #0866f5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.procurados-back:hover {
+  opacity: 0.8;
+  transform: translateX(-2px);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.procurados-container {
+  width: 100%;
+  max-width: 1600px;
+
+  margin: 40px auto 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.procurados-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  flex-wrap: wrap;
+}
+
+.procurados-header > div > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.procurados-header h1 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 44px;
+  font-weight: 800;
+
+  letter-spacing: -1.4px;
+}
+
+.procurados-header p {
+  max-width: 700px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   BOTÃO NOVO
+========================================= */
+
+.procurados-new {
+  height: 54px;
+
+  padding: 0 24px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  border: 0;
+  border-radius: 10px;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 24px rgba(8, 102, 245, 0.2);
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.procurados-new:hover {
+  transform: translateY(-2px);
+
+  background: #075bd8;
+
+  box-shadow:
+    0 14px 28px rgba(8, 102, 245, 0.26);
+}
+
+
+/* =========================================
+   RESUMO
+========================================= */
+
+.procurados-summary {
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-top: 34px;
+}
+
+.procurados-summary-card {
+  min-height: 145px;
+
+  padding: 24px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.04);
+}
+
+.procurados-summary-icon {
+  width: 54px;
+  height: 54px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.procurados-summary-card strong {
+  display: block;
+
+  color: #101828;
+
+  font-size: 34px;
+  line-height: 1;
+}
+
+.procurados-summary-card span {
+  display: block;
+
+  margin-top: 7px;
+
+  color: #667085;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   PAINEL
+========================================= */
+
+.procurados-panel {
+  margin-top: 24px;
+
+  padding-bottom: 26px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 17px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 30px rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================
+   HEADER DA LISTA
+========================================= */
+
+.procurados-panel-header {
+  padding: 26px 28px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  flex-wrap: wrap;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.procurados-panel-header h2 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.procurados-panel-header p {
+  margin: 6px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   BUSCA
+========================================= */
+
+.procurados-search {
+  width: 390px;
+  height: 44px;
+
+  padding: 0 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.procurados-search:focus-within {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+.procurados-search input {
+  width: 100%;
+  height: 100%;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.procurados-search input::placeholder {
+  color: #98a2b3;
+}
+
+
+/* =========================================
+   GRID DOS CARDS
+========================================= */
+
+.procurados-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+
+  padding: 24px 28px 0;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.procurados-card {
+  overflow: hidden;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 15px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 6px 22px rgba(15, 23, 42, 0.035);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.procurados-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #cfd8e6;
+
+  box-shadow:
+    0 14px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =========================================
+   FOTO DO CARD
+========================================= */
+
+.procurados-card-image {
+  position: relative;
+
+  height: 230px;
+
+  overflow: hidden;
+
+  background: #e9eef5;
+}
+
+.procurados-card-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.procurados-card-no-image {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #aeb9c8;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f7f9fc,
+      #e8edf4
+    );
+}
+
+
+/* =========================================
+   CONTEÚDO DO CARD
+========================================= */
+
+.procurados-card-content {
+  padding: 18px;
+}
+
+.procurados-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+}
+
+.procurados-card-top > span:first-child {
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.6px;
+}
+
+.procurados-card h3 {
+  margin: 14px 0 0;
+
+  color: #101828;
+
+  font-size: 19px;
+  font-weight: 800;
+
+  overflow-wrap: anywhere;
+}
+
+.procurados-rg {
+  margin: 5px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.procurados-reason {
+  min-height: 52px;
+
+  margin: 15px 0 0;
+
+  color: #667085;
+
+  font-size: 11px;
+  line-height: 1.55;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   FOOTER DO CARD
+========================================= */
+
+.procurados-card-footer {
+  margin-top: 18px;
+  padding-top: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.procurados-card-footer > span {
+  color: #98a2b3;
+
+  font-size: 9px;
+}
+
+.procurados-card-footer button {
+  height: 36px;
+
+  padding: 0 11px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  border: 1px solid #dce3eb;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.procurados-card-footer button:hover {
+  border-color: #b8d2ff;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+}
+
+
+/* =========================================
+   PRIORIDADES
+========================================= */
+
+.procurados-priority {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 9px;
+
+  border-radius: 7px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 0.4px;
+
+  text-transform: uppercase;
+}
+
+.procurados-card-image > .procurados-priority {
+  position: absolute;
+
+  top: 12px;
+  right: 12px;
+
+  box-shadow:
+    0 5px 15px rgba(15, 23, 42, 0.12);
+}
+
+.procurados-priority-baixa {
+  background: #eff8ff;
+
+  color: #175cd3;
+
+  border: 1px solid #b2ddff;
+}
+
+.procurados-priority-normal {
+  background: #f2f4f7;
+
+  color: #475467;
+
+  border: 1px solid #d0d5dd;
+}
+
+.procurados-priority-alta {
+  background: #fff6ed;
+
+  color: #c4320a;
+
+  border: 1px solid #ffd6ae;
+}
+
+.procurados-priority-critica {
+  background: #fef3f2;
+
+  color: #b42318;
+
+  border: 1px solid #fecdca;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.procurados-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 9px;
+
+  border-radius: 7px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.procurados-status-procurado {
+  background: #fef3f2;
+
+  color: #b42318;
+
+  border: 1px solid #fecdca;
+}
+
+.procurados-status-capturado {
+  background: #ecfdf3;
+
+  color: #027a48;
+
+  border: 1px solid #abefc6;
+}
+
+.procurados-status-encerrado {
+  background: #f2f4f7;
+
+  color: #667085;
+
+  border: 1px solid #d0d5dd;
+}
+
+
+/* =========================================
+   VAZIO
+========================================= */
+
+.procurados-empty {
+  min-height: 290px;
+
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  color: #98a2b3;
+
+  text-align: center;
+}
+
+.procurados-empty > svg {
+  margin-bottom: 7px;
+
+  color: #0866f5;
+}
+
+.procurados-empty strong {
+  color: #344054;
+
+  font-size: 14px;
+}
+
+.procurados-empty p {
+  max-width: 420px;
+
+  margin: 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   MODAL OVERLAY
+========================================= */
+
+.procurados-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 99999;
+
+  padding: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(15, 23, 42, 0.68);
+
+  backdrop-filter: blur(7px);
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.procurados-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 760px;
+  max-height: 92vh;
+
+  padding: 38px;
+
+  overflow-y: auto;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 35px 100px rgba(15, 23, 42, 0.32);
+}
+
+.procurados-details-modal {
+  max-width: 900px;
+}
+
+
+/* =========================================
+   FECHAR MODAL
+========================================= */
+
+.procurados-modal-close {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #667085;
+
+  cursor: pointer;
+}
+
+.procurados-modal-close:hover {
+  background: #f8fafc;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   HEADER DO MODAL
+========================================= */
+
+.procurados-modal-label {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.procurados-modal h2 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 30px;
+  font-weight: 800;
+
+  letter-spacing: -0.8px;
+}
+
+.procurados-modal-description {
+  margin: 8px 0 0;
+
+  color: #667085;
+
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   UPLOAD
+========================================= */
+
+.procurados-upload-card {
+  margin-top: 24px;
+
+  padding: 16px;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 13px;
+
+  background: #f8fafc;
+}
+
+.procurados-upload-title {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 12px;
+
+  color: #0866f5;
+}
+
+.procurados-upload-title strong {
+  display: block;
+
+  color: #344054;
+
+  font-size: 11px;
+}
+
+.procurados-upload-title span {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+}
+
+.procurados-upload-area {
+  min-height: 190px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border: 1.5px dashed #bfd3f5;
+  border-radius: 11px;
+
+  background: #ffffff;
+
+  color: #0866f5;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.procurados-upload-area:hover {
+  transform: translateY(-1px);
+
+  border-color: #0866f5;
+
+  background: #f7faff;
+}
+
+.procurados-upload-area strong {
+  color: #344054;
+
+  font-size: 11px;
+}
+
+.procurados-upload-area span {
+  color: #98a2b3;
+
+  font-size: 9px;
+}
+
+
+/* =========================================
+   PREVIEW
+========================================= */
+
+.procurados-preview {
+  position: relative;
+
+  width: 100%;
+  height: 280px;
+
+  overflow: hidden;
+
+  border-radius: 11px;
+
+  background: #e9eef5;
+}
+
+.procurados-preview img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.procurados-preview button {
+  position: absolute;
+
+  top: 10px;
+  right: 10px;
+
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 0;
+  border-radius: 8px;
+
+  background: rgba(15, 23, 42, 0.8);
+
+  color: #ffffff;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.procurados-form-grid {
+  display: grid;
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 14px;
+}
+
+.procurados-field {
+  margin-top: 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.procurados-field > span {
+  color: #344054;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.procurados-field input,
+.procurados-field select,
+.procurados-field textarea {
+  width: 100%;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.procurados-field input,
+.procurados-field select {
+  height: 50px;
+
+  padding: 0 14px;
+}
+
+.procurados-field textarea {
+  padding: 13px 14px;
+
+  resize: vertical;
+
+  line-height: 1.6;
+}
+
+.procurados-field input:focus,
+.procurados-field select:focus,
+.procurados-field textarea:focus {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+
+/* =========================================
+   AÇÕES DO MODAL
+========================================= */
+
+.procurados-modal-actions {
+  margin-top: 28px;
+  padding-top: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.procurados-cancel,
+.procurados-submit {
+  height: 48px;
+
+  padding: 0 21px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.procurados-cancel {
+  border: 1px solid #d0d5dd;
+
+  background: #ffffff;
+
+  color: #344054;
+}
+
+.procurados-submit {
+  border: 0;
+
+  background: #0866f5;
+
+  color: #ffffff;
+}
+
+.procurados-submit:hover {
+  background: #075bd8;
+}
+
+.procurados-cancel:disabled,
+.procurados-submit:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   DETALHES
+========================================= */
+
+.procurados-details-layout {
+  margin-top: 25px;
+
+  display: grid;
+  grid-template-columns:
+    300px 1fr;
+
+  gap: 18px;
+}
+
+.procurados-details-photo {
+  min-height: 340px;
+
+  overflow: hidden;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 14px;
+
+  background: #edf1f6;
+}
+
+.procurados-details-photo img {
+  width: 100%;
+  height: 100%;
+
+  min-height: 340px;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.procurados-details-no-photo {
+  min-height: 340px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  color: #98a2b3;
+}
+
+.procurados-details-info {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+.procurados-details-item {
+  padding: 15px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 10px;
+
+  background: #fafbfc;
+}
+
+.procurados-details-item > span {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.procurados-details-item > strong {
+  color: #344054;
+
+  font-size: 12px;
+}
+
+
+/* =========================================
+   BLOCOS DE DETALHES
+========================================= */
+
+.procurados-details-block {
+  margin-top: 16px;
+
+  padding: 18px;
+
+  border: 1px solid #e7ebf0;
+  border-radius: 11px;
+
+  background: #f8fafc;
+}
+
+.procurados-details-block > span {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.procurados-details-block p {
+  margin: 0;
+
+  color: #475467;
+
+  font-size: 12px;
+  line-height: 1.7;
+
+  white-space: pre-wrap;
+}
+
+
+/* =========================================
+   AÇÕES DE STATUS
+========================================= */
+
+.procurados-status-actions {
+  margin-top: 22px;
+  padding-top: 20px;
+
+  display: flex;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.procurados-status-button {
+  min-height: 44px;
+
+  padding: 0 16px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border-radius: 8px;
+
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 750;
+
+  cursor: pointer;
+}
+
+.procurados-status-button.secondary {
+  border: 1px solid #d0d5dd;
+
+  background: #ffffff;
+
+  color: #344054;
+}
+
+.procurados-status-button.captured {
+  border: 1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.procurados-status-button.closed {
+  border: 1px solid #d0d5dd;
+
+  background: #f2f4f7;
+
+  color: #475467;
+}
+
+.procurados-status-button:disabled {
+  opacity: 0.55;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   SCROLL MODAL
+========================================= */
+
+.procurados-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.procurados-modal::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.procurados-modal::-webkit-scrollbar-thumb {
+  background: #d0d5dd;
+
+  border-radius: 999px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1150px) {
+  .procurados-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 900px) {
+  .procurados-page {
+    padding: 30px 22px 55px;
+  }
+
+  .procurados-header h1 {
+    font-size: 36px;
+  }
+
+  .procurados-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .procurados-panel-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .procurados-search {
+    width: 100%;
+  }
+
+  .procurados-details-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .procurados-details-photo {
+    max-height: 420px;
+  }
+}
+
+
+@media (max-width: 650px) {
+  .procurados-page {
+    padding: 24px 15px 45px;
+  }
+
+  .procurados-container {
+    margin-top: 28px;
+  }
+
+  .procurados-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .procurados-header h1 {
+    font-size: 31px;
+  }
+
+  .procurados-new {
+    width: 100%;
+  }
+
+  .procurados-grid {
+    grid-template-columns: 1fr;
+
+    padding:
+      20px 16px 0;
+  }
+
+  .procurados-card-image {
+    height: 260px;
+  }
+
+  .procurados-modal-overlay {
+    padding: 14px;
+  }
+
+  .procurados-modal {
+    padding: 30px 20px;
+  }
+
+  .procurados-form-grid,
+  .procurados-details-info {
+    grid-template-columns: 1fr;
+  }
+
+  .procurados-modal-actions,
+  .procurados-status-actions {
+    flex-direction: column;
+  }
+
+  .procurados-cancel,
+  .procurados-submit,
+  .procurados-status-button {
+    width: 100%;
+  }
+}

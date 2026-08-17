@@ -1,0 +1,170 @@
+.final-cta {
+  width: 100%;
+  padding: 85px 48px;
+
+  background: #0866f5;
+}
+
+.final-cta-container {
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 50px;
+}
+
+.final-cta-content {
+  max-width: 720px;
+}
+
+.final-cta-content > span {
+  display: inline-block;
+  margin-bottom: 14px;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+
+  color: #dceaff;
+}
+
+.final-cta-content h2 {
+  margin: 0;
+
+  font-size: clamp(38px, 4vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+
+  color: #ffffff;
+}
+
+.final-cta-content p {
+  max-width: 650px;
+
+  margin: 18px 0 0;
+
+  font-size: 16px;
+  line-height: 1.7;
+
+  color: #dceaff;
+}
+
+
+/* BOTÕES */
+
+.final-cta-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 14px;
+
+  flex-shrink: 0;
+}
+
+.final-cta-primary,
+.final-cta-secondary {
+  width: auto;
+  min-width: 200px;
+  height: 52px;
+
+  padding: 0 24px;
+  margin: 0;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: none;
+
+  box-sizing: border-box;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+
+  text-decoration: none;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.final-cta-primary {
+  border: 1px solid #ffffff;
+
+  background: #ffffff;
+  color: #0866f5;
+}
+
+.final-cta-primary:hover {
+  background: #f5f8ff;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.final-cta-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.55);
+
+  background: transparent;
+  color: #ffffff;
+}
+
+.final-cta-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+
+  border-color: #ffffff;
+
+  transform: translateY(-2px);
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .final-cta-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .final-cta-actions {
+    justify-content: flex-start;
+  }
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+  .final-cta {
+    padding: 70px 20px;
+  }
+
+  .final-cta-actions {
+    width: 100%;
+
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .final-cta-primary,
+  .final-cta-secondary {
+    width: 100%;
+    min-width: 0;
+  }
+}

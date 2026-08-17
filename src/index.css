@@ -1,0 +1,802 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
+  section,
+footer {
+  scroll-margin-top: 90px;
+}
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+
+  font-family: Inter, Arial, Helvetica, sans-serif;
+
+  background: #ffffff;
+  color: #101828;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.profile-box {
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+
+  background: #f8fafc;
+}
+
+.profile-box svg {
+  margin-bottom: 7px;
+
+  color: #0866f5;
+}
+
+.profile-box span {
+  font-size: 10px;
+  color: #98a2b3;
+}
+
+.profile-box strong {
+  font-size: 13px;
+  color: #344054;
+}
+
+/* =========================================
+   AUSÊNCIAS - PÁGINA
+========================================= */
+
+.absence-summary {
+  min-height: 210px;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 18px;
+
+  background: #ffffff;
+
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.045);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.absence-summary:hover {
+  transform: translateY(-4px);
+
+  border-color: #d2dded;
+
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+
+/* =========================================
+   CARDS DE RESUMO
+========================================= */
+
+.absence-card-icon {
+  width: 56px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 14px;
+
+  background: #edf5ff;
+  color: #0866f5;
+}
+
+.absence-card-icon.pending {
+  background: #fff7e8;
+  color: #d97706;
+}
+
+.absence-card-icon.approved {
+  background: #ecfdf3;
+  color: #16a34a;
+}
+
+.absence-card-icon.rejected {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.absence-card-tag {
+  padding: 7px 10px;
+
+  border-radius: 7px;
+
+  background: #f8fafc;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.8px;
+
+  color: #98a2b3;
+}
+
+.absence-summary strong {
+  display: block;
+
+  font-size: 44px;
+  line-height: 1;
+
+  color: #101828;
+}
+
+.absence-summary > div:last-child > span {
+  display: block;
+
+  margin-top: 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #667085;
+}
+
+
+/* =========================================
+   TABELA
+========================================= */
+
+.absence-th {
+  padding: 20px 28px;
+
+  border-bottom: 1px solid #e8ecf2;
+
+  text-align: left;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+
+  color: #98a2b3;
+}
+
+.absence-td {
+  padding: 26px 28px;
+
+  border-bottom: 1px solid #edf0f4;
+
+  font-size: 14px;
+
+  color: #475467;
+}
+
+.absence-td strong {
+  display: block;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: #344054;
+}
+
+.absence-table-row {
+  transition:
+    background 0.15s ease;
+}
+
+.absence-table-row:hover {
+  background: #fafcff;
+}
+
+.absence-table-row:last-child .absence-td {
+  border-bottom: 0;
+}
+
+.absence-table-sub {
+  display: block;
+
+  max-width: 320px;
+
+  margin-top: 7px;
+
+  overflow: hidden;
+
+  font-size: 12px;
+
+  color: #98a2b3;
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.absence-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 85px;
+
+  padding: 8px 12px;
+
+  border-radius: 999px;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.absence-status.pending {
+  background: #fff7e8;
+  color: #c66a0a;
+}
+
+.absence-status.approved {
+  background: #ecfdf3;
+  color: #16a34a;
+}
+
+.absence-status.rejected {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+
+/* =========================================
+   BOTÃO DETALHES
+========================================= */
+
+.absence-view-button {
+  height: 42px;
+
+  padding: 0 16px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border: 1px solid #dfe5ec;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.absence-view-button:hover {
+  transform: translateY(-1px);
+
+  border-color: #b8d2ff;
+
+  background: #f3f7ff;
+
+  color: #0866f5;
+}
+
+
+/* =========================================
+   FUNDO DO MODAL
+========================================= */
+
+.absence-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 99999;
+
+  padding: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(15, 23, 42, 0.64);
+
+  backdrop-filter: blur(7px);
+}
+
+
+/* =========================================
+   MODAL NOVA SOLICITAÇÃO
+========================================= */
+
+.absence-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 900px;
+  max-height: 92vh;
+
+  padding: 44px;
+
+  overflow-y: auto;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 22px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 35px 100px rgba(15, 23, 42, 0.32);
+}
+
+.absence-details-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 720px;
+
+  padding: 42px;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 22px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 35px 100px rgba(15, 23, 42, 0.32);
+}
+
+
+/* =========================================
+   BOTÃO FECHAR MODAL
+========================================= */
+
+.absence-modal-close {
+  position: absolute;
+
+  top: 20px;
+  right: 20px;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #667085;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.absence-modal-close:hover {
+  transform: rotate(4deg);
+
+  background: #f8fafc;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   LABEL SUPERIOR DO MODAL
+========================================= */
+
+.absence-modal-label {
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.6px;
+
+  color: #0866f5;
+}
+
+
+/* =========================================
+   AVISO DO MODAL
+========================================= */
+
+.absence-modal-notice {
+  margin-top: 28px;
+
+  padding: 18px;
+
+  display: flex;
+  align-items: flex-start;
+
+  gap: 13px;
+
+  border: 1px solid #d9e7ff;
+  border-radius: 12px;
+
+  background: #f5f9ff;
+
+  color: #0866f5;
+}
+
+.absence-modal-notice svg {
+  flex-shrink: 0;
+
+  margin-top: 2px;
+}
+
+.absence-modal-notice strong {
+  display: block;
+
+  font-size: 12px;
+
+  color: #344054;
+}
+
+.absence-modal-notice p {
+  margin: 5px 0 0;
+
+  font-size: 11px;
+  line-height: 1.55;
+
+  color: #667085;
+}
+
+
+/* =========================================
+   CAMPOS DO FORMULÁRIO
+========================================= */
+
+.absence-field {
+  margin-top: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+.absence-field > span {
+  font-size: 12px;
+  font-weight: 700;
+
+  color: #344054;
+}
+
+.absence-field input,
+.absence-field select {
+  width: 100%;
+  height: 54px;
+
+  padding: 0 15px;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 13px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.absence-field textarea {
+  width: 100%;
+  min-height: 155px;
+
+  padding: 15px;
+
+  resize: vertical;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.absence-field input:focus,
+.absence-field select:focus,
+.absence-field textarea:focus {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 4px rgba(8, 102, 245, 0.09);
+}
+
+
+/* =========================================
+   AÇÕES DO MODAL
+========================================= */
+
+.absence-modal-actions {
+  margin-top: 32px;
+  padding-top: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 12px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.absence-cancel-button,
+.absence-submit-button {
+  height: 52px;
+
+  padding: 0 24px;
+
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.absence-cancel-button {
+  border: 1px solid #d0d5dd;
+
+  background: #ffffff;
+
+  color: #344054;
+}
+
+.absence-cancel-button:hover {
+  background: #f8fafc;
+}
+
+.absence-submit-button {
+  border: 0;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 8px 20px rgba(8, 102, 245, 0.17);
+}
+
+.absence-submit-button:hover {
+  transform: translateY(-1px);
+
+  background: #075bd8;
+
+  box-shadow:
+    0 12px 26px rgba(8, 102, 245, 0.23);
+}
+
+.absence-submit-button:disabled,
+.absence-cancel-button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+  transform: none;
+}
+
+
+/* =========================================
+   DETALHES DA SOLICITAÇÃO
+========================================= */
+
+.absence-details-grid {
+  margin-top: 30px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 14px;
+}
+
+.absence-details-grid > div {
+  padding: 20px;
+
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+
+  background: #f8fafc;
+}
+
+.absence-details-grid span,
+.absence-details-observation span {
+  display: block;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+
+  color: #98a2b3;
+}
+
+.absence-details-grid strong {
+  display: block;
+
+  margin-top: 8px;
+
+  font-size: 14px;
+
+  color: #344054;
+}
+
+.absence-details-observation {
+  margin-top: 16px;
+
+  padding: 21px;
+
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+
+  background: #f8fafc;
+}
+
+.absence-details-observation p {
+  margin: 9px 0 0;
+
+  font-size: 13px;
+  line-height: 1.7;
+
+  color: #475467;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1200px) {
+  .absence-summary {
+    min-height: 190px;
+  }
+
+  .absence-summary strong {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 900px) {
+  .absence-modal {
+    padding: 34px 26px;
+  }
+
+  .absence-details-modal {
+    padding: 34px 26px;
+  }
+}
+
+@media (max-width: 700px) {
+  .absence-modal-overlay {
+    padding: 15px;
+  }
+
+  .absence-modal {
+    padding: 28px 20px;
+  }
+
+  .absence-details-modal {
+    padding: 30px 20px;
+  }
+
+  .absence-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .absence-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .absence-cancel-button,
+  .absence-submit-button {
+    width: 100%;
+  }
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f7faff 0%,
+      #edf4ff 50%,
+      #e9f1fb 100%
+    ) !important;
+}
+
+body {
+  background-attachment: fixed !important;
+}

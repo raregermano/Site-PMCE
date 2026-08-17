@@ -1,0 +1,1138 @@
+/* =========================================
+   PÁGINA
+========================================= */
+
+.gestao-efetivo-page {
+  min-height: 100vh;
+  padding: 38px 42px 70px;
+
+  background: transparent;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.gestao-efetivo-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #0866f5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.gestao-efetivo-back:hover {
+  opacity: 0.8;
+  transform: translateX(-2px);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.gestao-efetivo-container {
+  width: 100%;
+  max-width: 1600px;
+
+  margin: 40px auto 0;
+}
+
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.gestao-efetivo-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  flex-wrap: wrap;
+}
+
+.gestao-efetivo-header > div > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.gestao-efetivo-header h1 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 44px;
+  font-weight: 800;
+
+  letter-spacing: -1.4px;
+}
+
+.gestao-efetivo-header p {
+  max-width: 700px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 15px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   BOTÃO NOVO POLICIAL
+========================================= */
+
+.gestao-efetivo-new {
+  height: 54px;
+
+  padding: 0 24px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  border: 0;
+  border-radius: 10px;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 24px rgba(8, 102, 245, 0.2);
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gestao-efetivo-new:hover {
+  transform: translateY(-2px);
+
+  background: #075bd8;
+
+  box-shadow:
+    0 14px 28px rgba(8, 102, 245, 0.26);
+}
+
+
+/* =========================================
+   CARDS
+========================================= */
+
+.gestao-efetivo-stats {
+  margin-top: 34px;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 18px;
+}
+
+.gestao-stat-card {
+  min-height: 180px;
+
+  padding: 26px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 17px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.04);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.gestao-stat-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #d3ddeb;
+
+  box-shadow:
+    0 16px 38px rgba(15, 23, 42, 0.07);
+}
+
+.gestao-stat-card strong {
+  display: block;
+
+  margin-top: 20px;
+
+  color: #101828;
+
+  font-size: 38px;
+  line-height: 1;
+}
+
+.gestao-stat-card span {
+  display: block;
+
+  margin-top: 8px;
+
+  color: #667085;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   ÍCONES DOS CARDS
+========================================= */
+
+.gestao-stat-icon {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.gestao-stat-icon.active {
+  background: #ecfdf3;
+
+  color: #16a34a;
+}
+
+.gestao-stat-icon.away {
+  background: #fff7e8;
+
+  color: #d97706;
+}
+
+.gestao-stat-icon.inactive {
+  background: #fef2f2;
+
+  color: #dc2626;
+}
+
+
+/* =========================================
+   PAINEL
+========================================= */
+
+.gestao-efetivo-panel {
+  margin-top: 24px;
+
+  overflow: hidden;
+
+  border: 1px solid #e3e8ef;
+  border-radius: 17px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 30px rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================
+   CABEÇALHO DO PAINEL
+========================================= */
+
+.gestao-efetivo-panel-header {
+  padding: 26px 28px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  flex-wrap: wrap;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.gestao-efetivo-panel-header h2 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.gestao-efetivo-panel-header p {
+  margin: 6px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.gestao-filters {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+.gestao-search {
+  width: 330px;
+  height: 44px;
+
+  padding: 0 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gestao-search:focus-within {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+.gestao-search input {
+  width: 100%;
+  height: 100%;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.gestao-search input::placeholder {
+  color: #98a2b3;
+}
+
+.gestao-filters select {
+  height: 44px;
+
+  padding: 0 34px 0 12px;
+
+  border: 1px solid #d9e0e8;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   TABELA
+========================================= */
+
+.gestao-table-wrapper {
+  overflow-x: auto;
+}
+
+.gestao-table {
+  width: 100%;
+  min-width: 1250px;
+
+  border-collapse: collapse;
+}
+
+.gestao-table thead {
+  background: #f8fafc;
+}
+
+.gestao-table th {
+  padding: 17px 22px;
+
+  border-bottom: 1px solid #e7ebf0;
+
+  text-align: left;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.gestao-table td {
+  padding: 19px 22px;
+
+  border-bottom: 1px solid #edf0f4;
+
+  color: #475467;
+
+  font-size: 12px;
+
+  vertical-align: middle;
+}
+
+.gestao-table tbody tr {
+  transition:
+    background 0.16s ease;
+}
+
+.gestao-table tbody tr:hover {
+  background: #fafcff;
+}
+
+.gestao-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+
+/* =========================================
+   MEMBRO
+========================================= */
+
+.gestao-member {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.gestao-member img,
+.gestao-member-avatar {
+  width: 44px;
+  height: 44px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+}
+
+.gestao-member img {
+  object-fit: cover;
+}
+
+.gestao-member-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.gestao-member strong {
+  display: block;
+
+  max-width: 250px;
+
+  overflow: hidden;
+
+  color: #101828;
+
+  font-size: 12px;
+  font-weight: 750;
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.gestao-member span {
+  display: block;
+
+  max-width: 250px;
+
+  margin-top: 4px;
+
+  overflow: hidden;
+
+  color: #98a2b3;
+
+  font-size: 10px;
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+
+/* =========================================
+   RG
+========================================= */
+
+.gestao-rg {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 5px;
+
+  color: #475467;
+
+  font-weight: 700;
+}
+
+.gestao-rg svg {
+  color: #98a2b3;
+}
+
+
+/* =========================================
+   PATENTE
+========================================= */
+
+.gestao-rank {
+  display: inline-flex;
+
+  padding: 7px 10px;
+
+  border: 1px solid #dce7f7;
+  border-radius: 7px;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 750;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   UNIDADE
+========================================= */
+
+.gestao-unit {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+
+  color: #475467;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.gestao-unit svg {
+  flex-shrink: 0;
+
+  color: #98a2b3;
+}
+
+
+/* =========================================
+   SITUAÇÃO
+========================================= */
+
+.gestao-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 78px;
+
+  padding: 7px 10px;
+
+  border-radius: 999px;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.gestao-status.active {
+  background: #ecfdf3;
+
+  color: #15803d;
+}
+
+.gestao-status.away {
+  background: #fff7e8;
+
+  color: #c66a0a;
+}
+
+.gestao-status.inactive {
+  background: #fef2f2;
+
+  color: #dc2626;
+}
+
+
+/* =========================================
+   AÇÕES
+========================================= */
+
+.gestao-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+}
+
+.gestao-edit {
+  height: 38px;
+
+  padding: 0 13px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border: 1px solid #dfe5ec;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.gestao-edit:hover {
+  border-color: #b8d2ff;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+}
+
+.gestao-remove {
+  width: 38px;
+  height: 38px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #f2d3d3;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #dc2626;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.gestao-remove:hover {
+  border-color: #fecaca;
+
+  background: #fef2f2;
+}
+
+
+/* =========================================
+   VAZIO / CARREGANDO
+========================================= */
+
+.gestao-empty {
+  min-height: 280px;
+
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  color: #98a2b3;
+}
+
+.gestao-empty-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 15px;
+
+  border-radius: 15px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.gestao-empty strong {
+  color: #344054;
+
+  font-size: 14px;
+}
+
+.gestao-empty p {
+  max-width: 400px;
+
+  margin: 6px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   MODAL OVERLAY
+========================================= */
+
+.gestao-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 99999;
+
+  padding: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(15, 23, 42, 0.65);
+
+  backdrop-filter: blur(7px);
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.gestao-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 760px;
+  max-height: 92vh;
+
+  padding: 38px;
+
+  overflow-y: auto;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 35px 100px rgba(15, 23, 42, 0.32);
+}
+
+
+/* =========================================
+   FECHAR MODAL
+========================================= */
+
+.gestao-modal-close {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e4e7ec;
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #667085;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.gestao-modal-close:hover {
+  background: #f8fafc;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   CABEÇALHO MODAL
+========================================= */
+
+.gestao-modal-label {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.gestao-modal h2 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 30px;
+  font-weight: 800;
+
+  letter-spacing: -0.8px;
+}
+
+.gestao-modal-description {
+  max-width: 590px;
+
+  margin: 8px 0 0;
+
+  color: #667085;
+
+  font-size: 12px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   FORMULÁRIO
+========================================= */
+
+.gestao-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 14px;
+}
+
+.gestao-field {
+  margin-top: 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.gestao-field > span {
+  color: #344054;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.gestao-field input,
+.gestao-field select {
+  width: 100%;
+  height: 50px;
+
+  padding: 0 14px;
+
+  border: 1px solid #d0d5dd;
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.gestao-field input:focus,
+.gestao-field select:focus {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px rgba(8, 102, 245, 0.08);
+}
+
+.gestao-field input:disabled {
+  background: #f5f7fa;
+
+  color: #98a2b3;
+
+  cursor: not-allowed;
+}
+
+.gestao-field small {
+  color: #98a2b3;
+
+  font-size: 9px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   BOTÕES MODAL
+========================================= */
+
+.gestao-modal-actions {
+  margin-top: 28px;
+  padding-top: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.gestao-modal-cancel,
+.gestao-modal-submit {
+  height: 48px;
+
+  padding: 0 21px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.gestao-modal-cancel {
+  border: 1px solid #d0d5dd;
+
+  background: #ffffff;
+
+  color: #344054;
+}
+
+.gestao-modal-cancel:hover {
+  background: #f8fafc;
+}
+
+.gestao-modal-submit {
+  border: 0;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 8px 20px rgba(8, 102, 245, 0.17);
+}
+
+.gestao-modal-submit:hover {
+  transform: translateY(-1px);
+
+  background: #075bd8;
+}
+
+.gestao-modal-cancel:disabled,
+.gestao-modal-submit:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+  transform: none;
+}
+
+
+/* =========================================
+   RESPONSIVO
+========================================= */
+
+@media (max-width: 1200px) {
+  .gestao-efetivo-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 900px) {
+  .gestao-efetivo-page {
+    padding: 30px 22px 55px;
+  }
+
+  .gestao-efetivo-header h1 {
+    font-size: 36px;
+  }
+
+  .gestao-efetivo-panel-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gestao-filters {
+    width: 100%;
+  }
+
+  .gestao-search {
+    width: 100%;
+  }
+
+  .gestao-filters select {
+    flex: 1;
+  }
+}
+
+
+@media (max-width: 650px) {
+  .gestao-efetivo-page {
+    padding: 24px 15px 45px;
+  }
+
+  .gestao-efetivo-container {
+    margin-top: 28px;
+  }
+
+  .gestao-efetivo-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gestao-efetivo-header h1 {
+    font-size: 31px;
+  }
+
+  .gestao-efetivo-new {
+    width: 100%;
+  }
+
+  .gestao-efetivo-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .gestao-stat-card {
+    min-height: 155px;
+  }
+
+  .gestao-modal-overlay {
+    padding: 14px;
+  }
+
+  .gestao-modal {
+    padding: 30px 20px;
+  }
+
+  .gestao-modal h2 {
+    font-size: 26px;
+  }
+
+  .gestao-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gestao-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .gestao-modal-cancel,
+  .gestao-modal-submit {
+    width: 100%;
+  }
+}

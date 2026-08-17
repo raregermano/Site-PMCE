@@ -1,0 +1,2007 @@
+/* =========================================
+   PÁGINA
+========================================= */
+
+.corregedoria-page {
+  min-height: 100vh;
+
+  padding: 38px 42px 70px;
+
+  background: transparent;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.corregedoria-loading {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f5f7fb;
+
+  color: #667085;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.corregedoria-back {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 8px;
+
+  color: #0866f5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.corregedoria-back:hover {
+  opacity: 0.8;
+
+  transform:
+    translateX(-2px);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.corregedoria-container {
+  width: 100%;
+  max-width: 1600px;
+
+  margin: 40px auto 0;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.corregedoria-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 28px;
+
+  flex-wrap: wrap;
+}
+
+.corregedoria-header > div > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.corregedoria-header h1 {
+  margin: 8px 0 0;
+
+  color: #101828;
+
+  font-size: 44px;
+  font-weight: 800;
+
+  letter-spacing: -1.4px;
+}
+
+.corregedoria-header p {
+  max-width: 740px;
+
+  margin: 10px 0 0;
+
+  color: #667085;
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   NOVO CASO
+========================================= */
+
+.corregedoria-new {
+  height: 54px;
+
+  padding: 0 24px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  border: 0;
+  border-radius: 10px;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 24px
+    rgba(8, 102, 245, 0.2);
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.corregedoria-new:hover {
+  transform:
+    translateY(-2px);
+
+  background: #075bd8;
+
+  box-shadow:
+    0 14px 28px
+    rgba(8, 102, 245, 0.26);
+}
+
+
+/* =========================================
+   RESUMO
+========================================= */
+
+.corregedoria-summary {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-top: 34px;
+}
+
+.corregedoria-summary article {
+  min-height: 140px;
+
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  border:
+    1px solid #e3e8ef;
+
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 28px
+    rgba(15, 23, 42, 0.04);
+}
+
+.corregedoria-summary article > div {
+  width: 46px;
+  height: 46px;
+
+  margin-bottom: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.corregedoria-summary strong {
+  color: #101828;
+
+  font-size: 30px;
+  line-height: 1;
+}
+
+.corregedoria-summary span {
+  margin-top: 7px;
+
+  color: #667085;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   PAINEL
+========================================= */
+
+.corregedoria-panel {
+  margin-top: 24px;
+
+  overflow: hidden;
+
+  border:
+    1px solid #e3e8ef;
+
+  border-radius: 17px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 30px
+    rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================
+   HEADER DO PAINEL
+========================================= */
+
+.corregedoria-panel-header {
+  padding: 26px 28px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  flex-wrap: wrap;
+
+  border-bottom:
+    1px solid #edf0f4;
+}
+
+.corregedoria-panel-header h2 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.corregedoria-panel-header p {
+  margin: 6px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.corregedoria-filters {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  flex-wrap: wrap;
+}
+
+.corregedoria-search {
+  width: 310px;
+  height: 44px;
+
+  padding: 0 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border:
+    1px solid #d9e0e8;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #98a2b3;
+}
+
+.corregedoria-search:focus-within {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(8, 102, 245, 0.08);
+}
+
+.corregedoria-search input {
+  width: 100%;
+  height: 100%;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 11px;
+}
+
+.corregedoria-filters select {
+  height: 44px;
+
+  min-width: 155px;
+
+  padding: 0 12px;
+
+  border:
+    1px solid #d9e0e8;
+
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   GRID DE CASOS
+========================================= */
+
+.corregedoria-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+
+  padding: 24px 28px 28px;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.corregedoria-card {
+  min-height: 390px;
+
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  border:
+    1px solid #e4e9ef;
+
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 6px 22px
+    rgba(15, 23, 42, 0.03);
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.corregedoria-card:hover {
+  transform:
+    translateY(-3px);
+
+  border-color: #cfd8e6;
+
+  box-shadow:
+    0 14px 30px
+    rgba(15, 23, 42, 0.07);
+}
+
+
+/* =========================================
+   CARD TOPO
+========================================= */
+
+.corregedoria-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+}
+
+.corregedoria-card-top > div {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  flex-wrap: wrap;
+}
+
+.corregedoria-code {
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 0.6px;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.corregedoria-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 9px;
+
+  border-radius: 7px;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.corregedoria-status-aberto {
+  border:
+    1px solid #b2ddff;
+
+  background: #eff8ff;
+
+  color: #175cd3;
+}
+
+.corregedoria-status-em-investigacao {
+  border:
+    1px solid #fedf89;
+
+  background: #fffaeb;
+
+  color: #b54708;
+}
+
+.corregedoria-status-aguardando-decisao {
+  border:
+    1px solid #d6bbfb;
+
+  background: #f9f5ff;
+
+  color: #6941c6;
+}
+
+.corregedoria-status-concluido {
+  border:
+    1px solid #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.corregedoria-status-arquivado {
+  border:
+    1px solid #d0d5dd;
+
+  background: #f2f4f7;
+
+  color: #667085;
+}
+
+
+/* =========================================
+   PRIORIDADE
+========================================= */
+
+.corregedoria-prioridade {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 5px 7px;
+
+  border-radius: 6px;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.corregedoria-prioridade-baixa {
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+.corregedoria-prioridade-media {
+  background: #fffaeb;
+
+  color: #b54708;
+}
+
+.corregedoria-prioridade-alta {
+  background: #fef3f2;
+
+  color: #b42318;
+}
+
+
+/* =========================================
+   CARD CONTEÚDO
+========================================= */
+
+.corregedoria-card h3 {
+  margin: 17px 0 0;
+
+  color: #101828;
+
+  font-size: 17px;
+  font-weight: 800;
+
+  line-height: 1.4;
+}
+
+.corregedoria-card-type {
+  margin-top: 6px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   INVESTIGADO
+========================================= */
+
+.corregedoria-investigado {
+  margin-top: 16px;
+
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  border:
+    1px solid #e7ebf0;
+
+  border-radius: 9px;
+
+  background: #f8fafc;
+
+  color: #0866f5;
+}
+
+.corregedoria-investigado > div {
+  min-width: 0;
+}
+
+.corregedoria-investigado span {
+  display: block;
+
+  color: #98a2b3;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.corregedoria-investigado strong {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #344054;
+
+  font-size: 10px;
+}
+
+.corregedoria-investigado small {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+}
+
+
+/* =========================================
+   DESCRIÇÃO
+========================================= */
+
+.corregedoria-card-description {
+  min-height: 60px;
+
+  margin: 14px 0 0;
+
+  color: #667085;
+
+  font-size: 10px;
+  line-height: 1.65;
+
+  display: -webkit-box;
+
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   ESTATÍSTICAS
+========================================= */
+
+.corregedoria-card-stats {
+  margin-top: 14px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  flex-wrap: wrap;
+}
+
+.corregedoria-card-stats span {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 5px;
+
+  color: #667085;
+
+  font-size: 8px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.corregedoria-card-footer {
+  margin-top: auto;
+  padding-top: 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  border-top:
+    1px solid #edf0f4;
+}
+
+.corregedoria-card-footer > span {
+  color: #98a2b3;
+
+  font-size: 8px;
+}
+
+.corregedoria-card-footer > span strong {
+  color: #667085;
+}
+
+.corregedoria-card-footer button {
+  height: 36px;
+
+  padding: 0 12px;
+
+  border:
+    1px solid #dfe5ec;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.corregedoria-card-footer button:hover {
+  border-color: #b8d2ff;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+}
+
+
+/* =========================================
+   VAZIO
+========================================= */
+
+.corregedoria-empty {
+  min-height: 290px;
+
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  color: #98a2b3;
+
+  text-align: center;
+}
+
+.corregedoria-empty svg {
+  color: #0866f5;
+}
+
+.corregedoria-empty strong {
+  color: #344054;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.corregedoria-modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  z-index: 99999;
+
+  padding: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    rgba(15, 23, 42, 0.68);
+
+  backdrop-filter:
+    blur(7px);
+}
+
+.corregedoria-modal-overlay-front {
+  z-index: 100000;
+}
+
+.corregedoria-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 800px;
+  max-height: 92vh;
+
+  padding: 38px;
+
+  overflow-y: auto;
+
+  border:
+    1px solid #e4e7ec;
+
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 35px 100px
+    rgba(15, 23, 42, 0.32);
+}
+
+.corregedoria-details-modal {
+  max-width: 1050px;
+}
+
+.corregedoria-small-modal {
+  max-width: 650px;
+}
+
+
+/* =========================================
+   FECHAR
+========================================= */
+
+.corregedoria-modal-close {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border:
+    1px solid #e4e7ec;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #667085;
+
+  cursor: pointer;
+}
+
+.corregedoria-modal-close:hover {
+  background: #f8fafc;
+
+  color: #101828;
+}
+
+
+/* =========================================
+   CABEÇALHO MODAL
+========================================= */
+
+.corregedoria-modal-label {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.corregedoria-modal h2 {
+  margin: 8px 0 0;
+
+  padding-right: 50px;
+
+  color: #101828;
+
+  font-size: 30px;
+  font-weight: 800;
+
+  letter-spacing: -0.8px;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.corregedoria-form-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 14px;
+}
+
+.corregedoria-form-grid label,
+.corregedoria-full-field {
+  margin-top: 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.corregedoria-form-grid label > span,
+.corregedoria-full-field > span {
+  color: #344054;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.corregedoria-form-grid input,
+.corregedoria-form-grid select,
+.corregedoria-full-field input,
+.corregedoria-full-field select,
+.corregedoria-full-field textarea {
+  width: 100%;
+
+  border:
+    1px solid #d0d5dd;
+
+  border-radius: 9px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #344054;
+
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.corregedoria-form-grid input,
+.corregedoria-form-grid select,
+.corregedoria-full-field input,
+.corregedoria-full-field select {
+  height: 50px;
+
+  padding: 0 14px;
+}
+
+.corregedoria-full-field textarea {
+  min-height: 105px;
+
+  padding: 13px 14px;
+
+  resize: vertical;
+
+  line-height: 1.6;
+}
+
+.corregedoria-form-grid input:focus,
+.corregedoria-form-grid select:focus,
+.corregedoria-full-field input:focus,
+.corregedoria-full-field select:focus,
+.corregedoria-full-field textarea:focus {
+  border-color: #7fb0ff;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(8, 102, 245, 0.08);
+}
+
+
+/* =========================================
+   AÇÕES MODAL
+========================================= */
+
+.corregedoria-modal-actions {
+  margin-top: 28px;
+  padding-top: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  border-top:
+    1px solid #edf0f4;
+}
+
+.corregedoria-modal-actions button {
+  height: 48px;
+
+  padding: 0 21px;
+
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.corregedoria-modal-actions button.secondary {
+  border:
+    1px solid #d0d5dd;
+
+  background: #ffffff;
+
+  color: #344054;
+}
+
+.corregedoria-modal-actions button.primary {
+  border: 0;
+
+  background: #0866f5;
+
+  color: #ffffff;
+}
+
+.corregedoria-modal-actions button.primary:hover {
+  background: #075bd8;
+}
+
+.corregedoria-modal-actions button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   DETALHES - TAGS
+========================================= */
+
+.corregedoria-details-tags {
+  margin-top: 14px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  flex-wrap: wrap;
+}
+
+.corregedoria-type-tag {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 6px 8px;
+
+  border-radius: 6px;
+
+  background: #f2f4f7;
+
+  color: #667085;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   DETALHES GRID
+========================================= */
+
+.corregedoria-details-grid {
+  margin-top: 22px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.corregedoria-details-grid > div {
+  padding: 13px;
+
+  border:
+    1px solid #e7ebf0;
+
+  border-radius: 9px;
+
+  background: #f8fafc;
+}
+
+.corregedoria-details-grid span {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #98a2b3;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.corregedoria-details-grid strong {
+  color: #344054;
+
+  font-size: 9px;
+}
+
+
+/* =========================================
+   DESCRIÇÃO DETALHES
+========================================= */
+
+.corregedoria-details-description {
+  margin-top: 14px;
+
+  padding: 17px;
+
+  border:
+    1px solid #e7ebf0;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+}
+
+.corregedoria-details-description > span {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.corregedoria-details-description p {
+  margin: 0;
+
+  color: #475467;
+
+  font-size: 11px;
+  line-height: 1.7;
+
+  white-space: pre-wrap;
+}
+
+
+/* =========================================
+   CONTROLES DETALHES
+========================================= */
+
+.corregedoria-details-controls {
+  margin-top: 16px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  flex-wrap: wrap;
+}
+
+.corregedoria-details-controls select {
+  height: 40px;
+
+  padding: 0 10px;
+
+  border:
+    1px solid #d0d5dd;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.corregedoria-details-controls button {
+  height: 40px;
+
+  padding: 0 12px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  border:
+    1px solid #dfe5ec;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.corregedoria-details-controls button:hover {
+  border-color: #b8d2ff;
+
+  background: #f4f8ff;
+
+  color: #0866f5;
+}
+
+.corregedoria-details-controls button.conclude {
+  border-color: #abefc6;
+
+  background: #ecfdf3;
+
+  color: #027a48;
+}
+
+
+/* =========================================
+   SEÇÕES
+========================================= */
+
+.corregedoria-section {
+  margin-top: 24px;
+
+  padding-top: 20px;
+
+  border-top:
+    1px solid #edf0f4;
+}
+
+.corregedoria-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+}
+
+.corregedoria-section-header h3 {
+  margin: 0;
+
+  color: #101828;
+
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.corregedoria-section-header p {
+  margin: 5px 0 0;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+}
+
+.corregedoria-section-header > button {
+  height: 37px;
+
+  padding: 0 11px;
+
+  display: inline-flex;
+  align-items: center;
+
+  gap: 6px;
+
+  border: 0;
+  border-radius: 8px;
+
+  background: #0866f5;
+
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.corregedoria-section-empty {
+  min-height: 110px;
+
+  margin-top: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border:
+    1px dashed #d9e0e8;
+
+  border-radius: 9px;
+
+  background: #fafbfc;
+
+  color: #98a2b3;
+
+  font-size: 9px;
+}
+
+
+/* =========================================
+   TIMELINE
+========================================= */
+
+.corregedoria-timeline {
+  position: relative;
+
+  margin-top: 16px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.corregedoria-timeline-item {
+  position: relative;
+
+  padding:
+    0
+    0
+    22px
+    25px;
+
+  display: grid;
+
+  grid-template-columns:
+    1fr;
+}
+
+.corregedoria-timeline-item::before {
+  content: "";
+
+  position: absolute;
+
+  top: 9px;
+  bottom: -3px;
+  left: 6px;
+
+  width: 1px;
+
+  background: #dce5ef;
+}
+
+.corregedoria-timeline-item:last-child::before {
+  display: none;
+}
+
+.corregedoria-timeline-dot {
+  position: absolute;
+
+  top: 5px;
+  left: 2px;
+
+  width: 9px;
+  height: 9px;
+
+  border: 2px solid #ffffff;
+
+  border-radius: 50%;
+
+  background: #0866f5;
+
+  box-shadow:
+    0 0 0 2px
+    #b8d2ff;
+}
+
+.corregedoria-timeline-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+}
+
+.corregedoria-timeline-top strong {
+  color: #344054;
+
+  font-size: 10px;
+}
+
+.corregedoria-timeline-top span {
+  color: #98a2b3;
+
+  font-size: 8px;
+}
+
+.corregedoria-timeline-item small {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #98a2b3;
+
+  font-size: 8px;
+}
+
+.corregedoria-timeline-item p {
+  margin: 7px 0 0;
+
+  color: #667085;
+
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   PROVAS
+========================================= */
+
+.corregedoria-provas-grid {
+  margin-top: 14px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 10px;
+}
+
+.corregedoria-prova-card {
+  padding: 13px;
+
+  display: grid;
+
+  grid-template-columns:
+    42px
+    minmax(0, 1fr)
+    auto;
+
+  align-items: center;
+
+  gap: 10px;
+
+  border:
+    1px solid #e7ebf0;
+
+  border-radius: 10px;
+
+  background: #f8fafc;
+}
+
+.corregedoria-prova-icon {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+.corregedoria-prova-content {
+  min-width: 0;
+}
+
+.corregedoria-prova-content > span {
+  display: block;
+
+  color: #0866f5;
+
+  font-size: 7px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+}
+
+.corregedoria-prova-content strong {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #344054;
+
+  font-size: 9px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.corregedoria-prova-content p {
+  margin: 5px 0 0;
+
+  color: #667085;
+
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+.corregedoria-prova-content small {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #98a2b3;
+
+  font-size: 7px;
+}
+
+.corregedoria-prova-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+}
+
+.corregedoria-prova-actions button {
+  width: 33px;
+  height: 33px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border:
+    1px solid #dfe5ec;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #475467;
+
+  cursor: pointer;
+}
+
+.corregedoria-prova-actions button:hover {
+  color: #0866f5;
+}
+
+.corregedoria-prova-actions button.danger {
+  border-color: #fecdca;
+
+  color: #b42318;
+}
+
+
+/* =========================================
+   PROVA - ABAS
+========================================= */
+
+.corregedoria-proof-tabs {
+  margin-top: 20px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 8px;
+}
+
+.corregedoria-proof-tabs button {
+  height: 43px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border:
+    1px solid #d0d5dd;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #667085;
+
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.corregedoria-proof-tabs button.active {
+  border-color: #86b6ff;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+}
+
+
+/* =========================================
+   UPLOAD
+========================================= */
+
+.corregedoria-file-field {
+  min-height: 170px;
+
+  margin-top: 18px;
+
+  padding: 25px;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border:
+    1px dashed #b7c4d4;
+
+  border-radius: 11px;
+
+  background: #fafcff;
+
+  color: #0866f5;
+
+  cursor: pointer;
+
+  text-align: center;
+}
+
+.corregedoria-file-field strong {
+  color: #344054;
+
+  font-size: 11px;
+}
+
+.corregedoria-file-field > span {
+  color: #98a2b3;
+
+  font-size: 8px;
+}
+
+.corregedoria-file-field input {
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  opacity: 0;
+
+  cursor: pointer;
+}
+
+.corregedoria-file-field small {
+  margin-top: 5px;
+
+  padding: 6px 9px;
+
+  border-radius: 6px;
+
+  background: #edf4ff;
+
+  color: #0866f5;
+
+  font-size: 8px;
+}
+
+
+/* =========================================
+   DECISÃO FINAL
+========================================= */
+
+.corregedoria-decision {
+  margin-top: 24px;
+
+  padding: 20px;
+
+  border:
+    1px solid #abefc6;
+
+  border-radius: 12px;
+
+  background: #ecfdf3;
+}
+
+.corregedoria-decision > span {
+  display: block;
+
+  color: #027a48;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+}
+
+.corregedoria-decision h3 {
+  margin: 7px 0 0;
+
+  color: #05603a;
+
+  font-size: 16px;
+}
+
+.corregedoria-decision p {
+  margin: 8px 0 0;
+
+  color: #067647;
+
+  font-size: 10px;
+  line-height: 1.65;
+
+  white-space: pre-wrap;
+}
+
+.corregedoria-decision small {
+  display: block;
+
+  margin-top: 9px;
+
+  color: #039855;
+
+  font-size: 8px;
+}
+
+
+/* =========================================
+   SCROLL
+========================================= */
+
+.corregedoria-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.corregedoria-modal::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.corregedoria-modal::-webkit-scrollbar-thumb {
+  background: #d0d5dd;
+
+  border-radius: 999px;
+}
+
+
+/* =========================================
+   RESPONSIVO
+========================================= */
+
+@media (
+  max-width: 1300px
+) {
+
+  .corregedoria-grid {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+
+}
+
+
+@media (
+  max-width: 1150px
+) {
+
+  .corregedoria-summary {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+
+  .corregedoria-details-grid {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+
+}
+
+
+@media (
+  max-width: 900px
+) {
+
+  .corregedoria-page {
+    padding:
+      30px
+      22px
+      55px;
+  }
+
+  .corregedoria-header h1 {
+    font-size: 36px;
+  }
+
+  .corregedoria-panel-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .corregedoria-filters {
+    width: 100%;
+  }
+
+  .corregedoria-search {
+    width: 100%;
+  }
+
+  .corregedoria-provas-grid {
+    grid-template-columns:
+      1fr;
+  }
+
+}
+
+
+@media (
+  max-width: 700px
+) {
+
+  .corregedoria-grid {
+    grid-template-columns:
+      1fr;
+
+    padding:
+      20px
+      16px
+      22px;
+  }
+
+  .corregedoria-form-grid {
+    grid-template-columns:
+      1fr;
+  }
+
+  .corregedoria-details-grid {
+    grid-template-columns:
+      1fr;
+  }
+
+}
+
+
+@media (
+  max-width: 650px
+) {
+
+  .corregedoria-page {
+    padding:
+      24px
+      15px
+      45px;
+  }
+
+  .corregedoria-container {
+    margin-top: 28px;
+  }
+
+  .corregedoria-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .corregedoria-header h1 {
+    font-size: 31px;
+  }
+
+  .corregedoria-new {
+    width: 100%;
+  }
+
+  .corregedoria-summary {
+    grid-template-columns:
+      1fr;
+  }
+
+  .corregedoria-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .corregedoria-filters select {
+    width: 100%;
+  }
+
+  .corregedoria-modal-overlay {
+    padding: 14px;
+  }
+
+  .corregedoria-modal {
+    padding:
+      30px
+      20px;
+  }
+
+  .corregedoria-modal h2 {
+    font-size: 25px;
+  }
+
+  .corregedoria-modal-actions {
+    flex-direction: column;
+  }
+
+  .corregedoria-modal-actions button {
+    width: 100%;
+  }
+
+  .corregedoria-details-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .corregedoria-details-controls select,
+  .corregedoria-details-controls button {
+    width: 100%;
+  }
+
+  .corregedoria-section-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .corregedoria-section-header > button {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .corregedoria-card-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .corregedoria-card-footer button {
+    width: 100%;
+  }
+
+}
