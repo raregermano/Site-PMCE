@@ -33,6 +33,7 @@ type Solicitacao = {
   analisado_por_nome: string | null
   analisado_em: string | null
   observacao_analise: string | null
+  solicitacao_origem_id?: number | null
 
   usuario?: {
     discordId: string

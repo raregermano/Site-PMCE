@@ -62,6 +62,10 @@ app.use(
   )
 )
 
+const isProduction =
+  String(process.env.FRONTEND_URL || "")
+    .startsWith("https://")
+
 app.set(
   "trust proxy",
   1
@@ -70,7 +74,8 @@ app.set(
 app.use(
   session({
     secret:
-      process.env.SESSION_SECRET,
+      process.env.SESSION_SECRET ||
+      "troque-essa-chave-depois",
 
     resave:
       false,
@@ -83,10 +88,12 @@ app.use(
         true,
 
       secure:
-        true,
+        isProduction,
 
       sameSite:
-        "none",
+        isProduction
+          ? "none"
+          : "lax",
 
       maxAge:
         24 *
@@ -1957,6 +1964,17 @@ if (
   db.prepare(`
     ALTER TABLE ausencias
     ADD COLUMN observacao_analise TEXT
+  `).run()
+}
+
+if (
+  !nomesColunas.includes(
+    "solicitacao_origem_id"
+  )
+) {
+  db.prepare(`
+    ALTER TABLE ausencias
+    ADD COLUMN solicitacao_origem_id INTEGER
   `).run()
 }
 
@@ -4137,6 +4155,7 @@ app.post(
       fim,
       motivo,
       observacoes,
+      solicitacao_origem_id,
     } = req.body
 
     if (
@@ -4163,6 +4182,73 @@ app.post(
         })
     }
 
+    let solicitacaoOrigemId =
+      null
+
+    if (
+      solicitacao_origem_id !==
+        undefined &&
+      solicitacao_origem_id !==
+        null
+    ) {
+      solicitacaoOrigemId =
+        Number(
+          solicitacao_origem_id
+        )
+
+      if (
+        !Number.isInteger(
+          solicitacaoOrigemId
+        )
+      ) {
+        return res
+          .status(400)
+          .json({
+            message:
+              "Solicitação de origem inválida.",
+          })
+      }
+
+      const solicitacaoOrigem =
+        db.prepare(`
+          SELECT
+            id,
+            discord_id,
+            status
+          FROM ausencias
+          WHERE id = ?
+        `).get(
+          solicitacaoOrigemId
+        )
+
+      if (
+        !solicitacaoOrigem ||
+        solicitacaoOrigem
+          .discord_id !==
+          req.session.user.id
+      ) {
+        return res
+          .status(404)
+          .json({
+            message:
+              "Solicitação original não encontrada.",
+          })
+      }
+
+      if (
+        solicitacaoOrigem
+          .status !==
+        "Recusada"
+      ) {
+        return res
+          .status(409)
+          .json({
+            message:
+              "Somente solicitações recusadas podem ser retificadas.",
+          })
+      }
+    }
+
     const resultado =
       db.prepare(`
         INSERT INTO ausencias (
@@ -4171,10 +4257,12 @@ app.post(
           fim,
           motivo,
           observacoes,
-          status
+          status,
+          solicitacao_origem_id
         )
 
         VALUES (
+          ?,
           ?,
           ?,
           ?,
@@ -4189,7 +4277,8 @@ app.post(
         motivo,
         observacoes ||
           "",
-        "Pendente"
+        "Pendente",
+        solicitacaoOrigemId
       )
 
     const novaAusencia =
@@ -4209,7 +4298,9 @@ app.post(
         "Solicitação de ausência",
 
       descricao:
-        `${req.session.user.globalName || req.session.user.username} enviou uma nova solicitação de ausência.`,
+        solicitacaoOrigemId
+          ? `${req.session.user.globalName || req.session.user.username} enviou uma retificação da solicitação AUS-${String(solicitacaoOrigemId).padStart(4, "0")}.`
+          : `${req.session.user.globalName || req.session.user.username} enviou uma nova solicitação de ausência.`,
 
       usuarioId:
         req.session.user.id,

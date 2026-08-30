@@ -22,6 +22,11 @@ type Solicitacao = {
   observacoes: string
   status: "Pendente" | "Aprovada" | "Recusada"
   criado_em: string
+  analisado_por_id?: string | null
+  analisado_por_nome?: string | null
+  analisado_em?: string | null
+  observacao_analise?: string | null
+  solicitacao_origem_id?: number | null
 }
 
 function Ausencias() {
@@ -33,6 +38,10 @@ function Ausencias() {
   const [fim, setFim] = useState("")
   const [motivo, setMotivo] = useState("")
   const [observacoes, setObservacoes] = useState("")
+  const [
+    solicitacaoOrigemId,
+    setSolicitacaoOrigemId,
+  ] = useState<number | null>(null)
 
   const [solicitacoes, setSolicitacoes] =
     useState<Solicitacao[]>([])
@@ -115,6 +124,8 @@ function Ausencias() {
             fim,
             motivo,
             observacoes,
+            solicitacao_origem_id:
+              solicitacaoOrigemId,
           }),
         }
       )
@@ -138,6 +149,9 @@ function Ausencias() {
       setFim("")
       setMotivo("")
       setObservacoes("")
+      setSolicitacaoOrigemId(
+        null
+      )
 
       setModalAberto(false)
     } catch (error) {
@@ -205,12 +219,52 @@ function Ausencias() {
     return `AUS-${String(id).padStart(4, "0")}`
   }
 
+  function limparFormulario() {
+    setInicio("")
+    setFim("")
+    setMotivo("")
+    setObservacoes("")
+    setSolicitacaoOrigemId(
+      null
+    )
+  }
+
+  function abrirNovaSolicitacao() {
+    limparFormulario()
+    setModalDetalhes(null)
+    setModalAberto(true)
+  }
+
+  function retificarSolicitacao(
+    solicitacao: Solicitacao
+  ) {
+    setInicio(
+      solicitacao.inicio
+    )
+    setFim(
+      solicitacao.fim
+    )
+    setMotivo(
+      solicitacao.motivo
+    )
+    setObservacoes(
+      solicitacao.observacoes ||
+        ""
+    )
+    setSolicitacaoOrigemId(
+      solicitacao.id
+    )
+    setModalDetalhes(null)
+    setModalAberto(true)
+  }
+
   function fecharModal() {
     if (enviando) {
       return
     }
 
     setModalAberto(false)
+    limparFormulario()
   }
 
   /* =========================
@@ -325,8 +379,8 @@ function Ausencias() {
 
           <button
             type="button"
-            onClick={() =>
-              setModalAberto(true)
+            onClick={
+              abrirNovaSolicitacao
             }
             style={{
               height: "52px",
@@ -853,7 +907,9 @@ function Ausencias() {
               }}
             >
               <span className="absence-modal-label">
-                NOVA SOLICITAÇÃO
+                {solicitacaoOrigemId
+                  ? "RETIFICAR SOLICITAÇÃO"
+                  : "NOVA SOLICITAÇÃO"}
               </span>
 
               <h2
@@ -865,7 +921,9 @@ function Ausencias() {
                   color: "#101828",
                 }}
               >
-                Solicitar ausência
+                {solicitacaoOrigemId
+                  ? "Retificar ausência"
+                  : "Solicitar ausência"}
               </h2>
 
               <p
@@ -877,11 +935,11 @@ function Ausencias() {
                   color: "#667085",
                 }}
               >
-                Informe o período e o
-                motivo do afastamento.
-                Após o envio, sua
-                solicitação ficará
-                aguardando análise.
+                {solicitacaoOrigemId
+                  ? `Revise os dados da ${protocolo(
+                      solicitacaoOrigemId
+                    )} e envie a correção para uma nova análise.`
+                  : "Informe o período e o motivo do afastamento. Após o envio, sua solicitação ficará aguardando análise."}
               </p>
             </div>
 
@@ -1025,7 +1083,9 @@ function Ausencias() {
               >
                 {enviando
                   ? "Enviando..."
-                  : "Enviar solicitação"}
+                  : solicitacaoOrigemId
+                    ? "Enviar retificação"
+                    : "Enviar solicitação"}
               </button>
             </div>
           </div>
@@ -1074,6 +1134,21 @@ function Ausencias() {
                 modalDetalhes.id
               )}
             </h2>
+
+            {modalDetalhes
+              .solicitacao_origem_id && (
+              <div className="absence-origin-box">
+                Esta solicitação é uma
+                retificação de{" "}
+                <strong>
+                  {protocolo(
+                    modalDetalhes
+                      .solicitacao_origem_id
+                  )}
+                </strong>
+                .
+              </div>
+            )}
 
             <div className="absence-details-grid">
               <div>
@@ -1129,6 +1204,60 @@ function Ausencias() {
                   "Nenhuma observação informada."}
               </p>
             </div>
+
+            {modalDetalhes.status ===
+              "Recusada" && (
+              <div className="absence-rejection-box">
+                <div>
+                  <span>
+                    MOTIVO DA RECUSA
+                  </span>
+
+                  <p>
+                    {modalDetalhes
+                      .observacao_analise ||
+                      "Nenhum motivo foi informado pelo gestor."}
+                  </p>
+                </div>
+
+                <div className="absence-rejection-meta">
+                  {modalDetalhes
+                    .analisado_por_nome && (
+                    <small>
+                      Analisado por{" "}
+                      <strong>
+                        {
+                          modalDetalhes
+                            .analisado_por_nome
+                        }
+                      </strong>
+                    </small>
+                  )}
+
+                  {modalDetalhes
+                    .analisado_em && (
+                    <small>
+                      {formatarDataHora(
+                        modalDetalhes
+                          .analisado_em
+                      )}
+                    </small>
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  className="absence-retify-button"
+                  onClick={() =>
+                    retificarSolicitacao(
+                      modalDetalhes
+                    )
+                  }
+                >
+                  Retificar solicitação
+                </button>
+              </div>
+            )}
           </div>
         </div>
       )}

@@ -731,6 +731,90 @@ img {
 }
 
 
+.absence-origin-box {
+  margin-top: 16px;
+  padding: 13px 15px;
+
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+
+  background: #eff6ff;
+
+  font-size: 12px;
+  line-height: 1.6;
+
+  color: #1d4ed8;
+}
+
+.absence-rejection-box {
+  margin-top: 16px;
+  padding: 20px;
+
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+
+  background: #fff7f7;
+}
+
+.absence-rejection-box span {
+  display: block;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+
+  color: #b42318;
+}
+
+.absence-rejection-box p {
+  margin: 9px 0 0;
+
+  font-size: 13px;
+  line-height: 1.7;
+
+  color: #7a271a;
+}
+
+.absence-rejection-meta {
+  margin-top: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.absence-rejection-meta small {
+  font-size: 11px;
+  color: #667085;
+}
+
+.absence-retify-button {
+  width: 100%;
+  height: 44px;
+
+  margin-top: 17px;
+
+  border: 0;
+  border-radius: 9px;
+
+  background: #b42318;
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+.absence-retify-button:hover {
+  filter: brightness(0.96);
+}
+
+
 /* =========================================
    RESPONSIVIDADE
 ========================================= */
